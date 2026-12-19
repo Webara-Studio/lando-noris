@@ -1,4 +1,5 @@
 node_modules/
+.rive-work/
 .DS_Store
 *.bak
 *.bak2
