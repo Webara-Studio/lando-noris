@@ -1,4 +1,5 @@
 # Keep local editor and Vercel configuration out of the site upload
 /.claude
 /.vercel/
+/.rive-work/
 /.env*

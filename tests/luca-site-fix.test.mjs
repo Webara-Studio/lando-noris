@@ -8,6 +8,24 @@ const root = dirname(dirname(fileURLToPath(import.meta.url)));
 const html = readFileSync(join(root, 'index.html'), 'utf8');
 const js = readFileSync(join(root, 'js/luca-site-fix.js'), 'utf8');
 const css = readFileSync(join(root, 'css/luca-site-fix.css'), 'utf8');
+const riveRuntime = readFileSync(join(root, 'js/lando.gold-v3.js'), 'utf8');
+
+test('native Luca Rive assets are loaded by the site runtime and used in Luca sections', () => {
+  for (const [file, artboard, machine] of [
+    ['luca-coupe', 'Luca Coupe', 'Luca Coupe'],
+    ['luca-nightfall', 'Luca Nightfall', 'Luca Nightfall']
+  ]) {
+    assert.ok(existsSync(join(root, `rive/${file}.riv`)), `missing native Rive file ${file}.riv`);
+    assert.ok(existsSync(join(root, `rive/source/${file}/openrive.json`)), `missing editable source for ${file}`);
+    assert.ok(riveRuntime.includes(`"${file}":"${file}.riv"`), `${file} is missing from the preload map`);
+    assert.ok(html.includes(`data-rive-file="${file}"`), `${file} not mounted in the page`);
+    assert.ok(html.includes(`data-rive-artboard="${artboard}"`));
+    assert.ok(html.includes(`data-rive-state-machine="${machine}"`));
+  }
+  assert.match(riveRuntime, /canvas\[data-rive-object\]\[data-rive-file="luca-coupe"\]/);
+  assert.match(riveRuntime, /canvas\[data-rive-object\]\[data-rive-file="luca-nightfall"\]/);
+  assert.match(css, /\.c\.is-callout \.callout-rive-w[\s\S]*?aspect-ratio:\s*11\s*\/\s*6/);
+});
 
 test('site loads the Luca repair layer after existing site scripts', () => {
   assert.match(html, /luca-site-fix\.css/);

@@ -1,4 +1,24 @@
-/* Luca-specific repair layer over the Lando-derived layout. */
+/* Native Luca Rive assets: local files, correctly sized for both breakpoints. */
+.c.is-callout .callout-rive-w {
+  width: min(86vw, 42rem);
+  aspect-ratio: 11 / 6;
+  margin-inline: auto;
+}
+.c.is-callout .callout-rive-w .callout-icon,
+.c.is-callout .callout-rive-w canvas {
+  width: 100%;
+  height: 100%;
+}
+.c.is-callout .callout-rive-w canvas,
+.callout-socials-rive-w canvas {
+  display: block;
+}
+.callout-socials-rive-w .callout-icon.icon-ball canvas {
+  width: 100%;
+  height: 100%;
+}
+
+/* Luca-specific repair layer over the inherited site layout. */
 .luca-no-racing { display: none !important; }
 
 .luca-brand-mark {
