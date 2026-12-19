@@ -8,7 +8,7 @@ const root = dirname(dirname(fileURLToPath(import.meta.url)));
 const asset = join(root, 'rive/page-transition.riv');
 const sourcePath = join(root, 'rive/source/luca-intro/openrive.json');
 
-test('page-transition Rive draws LUCA in the intro and retains the nested transition artboard', () => {
+test('page-transition Rive repeatedly writes and wipes green LUCA on brown until the loader closes', () => {
   assert.ok(existsSync(asset), 'missing page-transition.riv');
   assert.ok(existsSync(sourcePath), 'missing editable OpenRive source');
   const source = JSON.parse(readFileSync(sourcePath, 'utf8'));
@@ -25,21 +25,31 @@ test('page-transition Rive draws LUCA in the intro and retains the nested transi
   assert.deepEqual(letterNames, ['Luca letter A', 'Luca letter C', 'Luca letter L', 'Luca letter U']);
 
   const trims = wordmark.objects.filter((object) => object.type === 'TrimPath');
-  assert.equal(trims.length, 4, 'each letter should use a Rive trim-path reveal');
+  assert.equal(trims.length, 4, 'each letter should use a Rive trim-path reveal/wipe');
   const main = wordmark.animations.find((animation) => animation.props.name === 'main');
-  assert.ok(main, 'missing draw-on timeline');
-  assert.equal(main.props.duration, 30, 'the complete intro reveal must finish within the first half-second');
-  assert.equal(main.props.loopValue, 0, 'the wordmark should hold once fully drawn');
-  assert.equal(main.children.length, 4, 'draw-on timeline should animate all four letter paths');
-  const animatedTrimIds = main.children.map((track) => track.props.objectId).sort();
+  assert.ok(main, 'missing repeating draw/wipe timeline');
+  assert.equal(main.props.duration, 90);
+  assert.equal(main.props.loopValue, 1, 'draw/wipe sequence should repeat while the loader remains visible');
+  assert.equal(main.children.length, 8, 'timeline should animate start and end trims for all four letters');
+  const animatedTrimIds = [...new Set(main.children.map((track) => track.props.objectId))].sort();
   assert.deepEqual(animatedTrimIds, trims.map((trim) => trim.id).sort());
-  for (const track of main.children) {
-    const endTrack = track.children.find((property) => property.props.propertyKey === 115);
-    assert.ok(endTrack, 'letter trim path must animate its end value');
-    const frames = endTrack.children.map((frame) => frame.props);
-    assert.equal(frames[0].value, 0, 'each letter starts concealed');
-    assert.equal(frames.at(-1).value, 1, 'each letter completes its reveal');
+  for (const trim of trims) {
+    const tracks = main.children.filter((track) => track.props.objectId === trim.id);
+    const propertyKeys = tracks.map((track) => track.children[0].props.propertyKey).sort();
+    assert.deepEqual(propertyKeys, [114, 115], 'each letter needs both draw and wipe animation');
+    const startTrack = tracks.find((track) => track.children[0].props.propertyKey === 114);
+    const endTrack = tracks.find((track) => track.children[0].props.propertyKey === 115);
+    assert.equal(endTrack.children[0].children[0].props.value, 0, 'each letter starts concealed');
+    assert.equal(endTrack.children[0].children.at(-1).props.value, 1, 'each letter completes its write');
+    assert.equal(startTrack.children[0].children.at(-1).props.value, 1, 'each letter is fully wiped before the next loop');
   }
+  const wordmarkColors = wordmark.objects.filter((object) => object.type === 'SolidColor');
+  assert.equal(wordmarkColors.length, 4);
+  assert.ok(wordmarkColors.every((color) => color.props.colorValue === 0xffd2ff00), 'LUCA strokes should be green');
+
+  const transitionColors = transition.objects.filter((object) => object.type === 'SolidColor');
+  assert.equal(transitionColors.length, 1);
+  assert.equal(transitionColors[0].props.colorValue, 0xff4a2e20, 'loader background should be brown');
 
   const nested = transition.objects.find((object) => object.type === 'NestedArtboard');
   assert.ok(nested, 'page transition should retain its nested logo artboard');

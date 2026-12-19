@@ -200,22 +200,22 @@
     },
     "top": [
       {
-        "id": "BYu5-O2bDs",
+        "id": "BMbiP44KPL",
         "type": "Backboard",
         "props": {}
       }
     ],
     "artboards": [
       {
-        "id": "ch6yz8uil4",
+        "id": "Edvp862qii",
         "artboard": {
-          "id": "ch6yz8uil4",
+          "id": "Edvp862qii",
           "type": "Artboard",
           "props": {
             "x": 7252,
             "width": 1728,
             "height": 1117,
-            "styleId": "NP0-XQ57Qt",
+            "styleId": "uBDt8wPqcc",
             "name": "page-transition"
           },
           "ui": {
@@ -225,35 +225,35 @@
         },
         "objects": [
           {
-            "id": "U4SBp-4Y2O",
+            "id": "M75wK4s7eI",
             "type": "Event",
             "props": {
               "name": "remove-page-load",
-              "parentId": "ch6yz8uil4"
+              "parentId": "Edvp862qii"
             }
           },
           {
-            "id": "I_KIvkGdGQ",
+            "id": "RnOS-1MNOX",
             "type": "Event",
             "props": {
               "name": "remove-booleans",
-              "parentId": "ch6yz8uil4"
+              "parentId": "Edvp862qii"
             }
           },
           {
-            "id": "DoMEpqY5Vj",
+            "id": "A7883VZUYG",
             "type": "Node",
             "props": {
-              "parentId": "ch6yz8uil4",
+              "parentId": "Edvp862qii",
               "x": 865.2000122070312,
               "y": 551.2999877929688
             }
           },
           {
-            "id": "ZSzR9I4URo",
+            "id": "UFvH_O7pnD",
             "type": "Node",
             "props": {
-              "parentId": "DoMEpqY5Vj",
+              "parentId": "A7883VZUYG",
               "scaleX": 0,
               "scaleY": 0,
               "x": -1.2000732421875,
@@ -261,10 +261,10 @@
             }
           },
           {
-            "id": "CMylNcRvr2",
+            "id": "ANbpCgnbbZ",
             "type": "Node",
             "props": {
-              "parentId": "ZSzR9I4URo",
+              "parentId": "UFvH_O7pnD",
               "scaleX": 0.7699999809265137,
               "scaleY": 0.7699999809265137,
               "x": 0.00006103515625,
@@ -272,107 +272,107 @@
             }
           },
           {
-            "id": "-aVTH0DeDh",
+            "id": "M64BlTdE36",
             "type": "Node",
             "props": {
-              "parentId": "CMylNcRvr2",
+              "parentId": "ANbpCgnbbZ",
               "x": -0.0001813467388274148,
               "y": -0.00005480035542859696
             }
           },
           {
-            "id": "8qHJkRMAi_",
+            "id": "0ifggnkaza",
             "type": "NestedArtboard",
             "props": {
-              "parentId": "-aVTH0DeDh",
+              "parentId": "M64BlTdE36",
               "scaleX": 4.400000095367432,
               "scaleY": 4.400000095367432,
               "x": -180.39999389648438,
               "y": -198,
-              "artboardId": "42OXuwylie"
+              "artboardId": "j9zUpf-488"
             }
           },
           {
-            "id": "lfOWUi60DO",
+            "id": "824WUyjBIZ",
             "type": "NestedStateMachine",
             "props": {
-              "parentId": "8qHJkRMAi_",
-              "animationId": "jZBqki9KqV"
+              "parentId": "0ifggnkaza",
+              "animationId": "5OYSGd8T01"
             }
           },
           {
-            "id": "QeJOavUOGO",
+            "id": "C-L8IJueDW",
             "type": "NestedBool",
             "props": {
-              "parentId": "lfOWUi60DO",
+              "parentId": "824WUyjBIZ",
               "inputId": 1
             }
           },
           {
-            "id": "w1W2xbzboM",
+            "id": "mVNLtcEN2J",
             "type": "NestedBool",
             "props": {
-              "parentId": "lfOWUi60DO",
+              "parentId": "824WUyjBIZ",
               "inputId": 2
             }
           },
           {
-            "id": "7KZKG6LNKF",
+            "id": "gR_WXNF3zZ",
             "type": "NestedTrigger",
             "props": {
-              "parentId": "lfOWUi60DO",
+              "parentId": "824WUyjBIZ",
               "inputId": 0
             }
           },
           {
-            "id": "OB7JbITWr1",
+            "id": "SH8ezqQ3zn",
             "type": "ClippingShape",
             "props": {
-              "parentId": "ZSzR9I4URo",
-              "sourceId": "XMpcJ7fRbq"
+              "parentId": "UFvH_O7pnD",
+              "sourceId": "auMZquXCDs"
             }
           },
           {
-            "id": "XMpcJ7fRbq",
+            "id": "auMZquXCDs",
             "type": "Node",
             "props": {
-              "parentId": "DoMEpqY5Vj",
+              "parentId": "A7883VZUYG",
               "x": -3,
               "y": 18
             }
           },
           {
-            "id": "_3mA2CUKvn",
+            "id": "3T9cNXA7qY",
             "type": "Shape",
             "props": {
-              "parentId": "XMpcJ7fRbq",
+              "parentId": "auMZquXCDs",
               "x": 3,
               "y": -18
             }
           },
           {
-            "id": "xA7doHCb-h",
+            "id": "gFNaKERMK0",
             "type": "PointsPath",
             "props": {
-              "parentId": "_3mA2CUKvn",
+              "parentId": "3T9cNXA7qY",
               "pathFlags": 2,
               "isClosed": true
             }
           },
           {
-            "id": "gnItGHNJ3p",
+            "id": "4KEVmNf6-c",
             "type": "StraightVertex",
             "props": {
-              "parentId": "xA7doHCb-h",
+              "parentId": "gFNaKERMK0",
               "x": 29.0049991607666,
               "y": -27.03499984741211
             }
           },
           {
-            "id": "n5TaSTQKML",
+            "id": "0gy6E-ixLR",
             "type": "CubicDetachedVertex",
             "props": {
-              "parentId": "xA7doHCb-h",
+              "parentId": "gFNaKERMK0",
               "x": 16.145000457763672,
               "y": -27.03499984741211,
               "outRotation": 3.1415927410125732,
@@ -380,10 +380,10 @@
             }
           },
           {
-            "id": "hmwjPLqZ2I",
+            "id": "JOn-_EeKyy",
             "type": "CubicDetachedVertex",
             "props": {
-              "parentId": "xA7doHCb-h",
+              "parentId": "gFNaKERMK0",
               "x": 15.835000038146973,
               "y": -26.924999237060547,
               "inRotation": -0.6610431671142578,
@@ -393,10 +393,10 @@
             }
           },
           {
-            "id": "YQYLhaqflz",
+            "id": "4_CiEtqF6N",
             "type": "CubicDetachedVertex",
             "props": {
-              "parentId": "xA7doHCb-h",
+              "parentId": "gFNaKERMK0",
               "x": 15.654999732971191,
               "y": -26.655000686645508,
               "inRotation": -1.2793395519256592,
@@ -404,10 +404,10 @@
             }
           },
           {
-            "id": "F237LUgy45",
+            "id": "AqjA9Vxgdw",
             "type": "CubicDetachedVertex",
             "props": {
-              "parentId": "xA7doHCb-h",
+              "parentId": "gFNaKERMK0",
               "x": 7.135000228881836,
               "y": 8.6850004196167,
               "outRotation": 1.7506498098373413,
@@ -415,10 +415,10 @@
             }
           },
           {
-            "id": "llouo7H06R",
+            "id": "hxKsQcG3-M",
             "type": "CubicDetachedVertex",
             "props": {
-              "parentId": "xA7doHCb-h",
+              "parentId": "gFNaKERMK0",
               "x": 6.965000152587891,
               "y": 8.96500015258789,
               "inRotation": -0.7188299894332886,
@@ -428,10 +428,10 @@
             }
           },
           {
-            "id": "jfeQzs6ym9",
+            "id": "7GdkbGHq9m",
             "type": "CubicDetachedVertex",
             "props": {
-              "parentId": "xA7doHCb-h",
+              "parentId": "gFNaKERMK0",
               "x": 6.65500020980835,
               "y": 9.0649995803833,
               "inRotation": 0.09065988659858704,
@@ -439,10 +439,10 @@
             }
           },
           {
-            "id": "yG777JVNQ7",
+            "id": "rLrfSDAi5V",
             "type": "CubicDetachedVertex",
             "props": {
-              "parentId": "xA7doHCb-h",
+              "parentId": "gFNaKERMK0",
               "x": -10.78499984741211,
               "y": 9.0649995803833,
               "outRotation": 3.1415927410125732,
@@ -450,10 +450,10 @@
             }
           },
           {
-            "id": "3p2mevr6Wy",
+            "id": "bRS5tlVcFD",
             "type": "CubicDetachedVertex",
             "props": {
-              "parentId": "xA7doHCb-h",
+              "parentId": "gFNaKERMK0",
               "x": -10.994999885559082,
               "y": 9.015000343322754,
               "inRotation": 0.46364760398864746,
@@ -463,10 +463,10 @@
             }
           },
           {
-            "id": "lPGlXKtOqr",
+            "id": "Kg8F-paNHP",
             "type": "CubicDetachedVertex",
             "props": {
-              "parentId": "xA7doHCb-h",
+              "parentId": "gFNaKERMK0",
               "x": -11.164999961853027,
               "y": 8.875,
               "inRotation": 0.9827937483787537,
@@ -476,10 +476,10 @@
             }
           },
           {
-            "id": "ZY4gEVoyBq",
+            "id": "fLY4luLYPx",
             "type": "CubicDetachedVertex",
             "props": {
-              "parentId": "xA7doHCb-h",
+              "parentId": "gFNaKERMK0",
               "x": -11.265000343322754,
               "y": 8.675000190734863,
               "inRotation": 1.292496681213379,
@@ -489,10 +489,10 @@
             }
           },
           {
-            "id": "stGf2kTZYi",
+            "id": "gXN-fFOWwP",
             "type": "CubicDetachedVertex",
             "props": {
-              "parentId": "xA7doHCb-h",
+              "parentId": "gFNaKERMK0",
               "x": -11.265000343322754,
               "y": 8.454999923706055,
               "inRotation": 1.8490959405899048,
@@ -500,28 +500,28 @@
             }
           },
           {
-            "id": "GwqtGC7mte",
+            "id": "5SM2eZsSai",
             "type": "StraightVertex",
             "props": {
-              "parentId": "xA7doHCb-h",
+              "parentId": "gFNaKERMK0",
               "x": 1.6150000095367432,
               "y": -45.005001068115234
             }
           },
           {
-            "id": "NbQrmc3YH7",
+            "id": "X7cR6GfCRi",
             "type": "StraightVertex",
             "props": {
-              "parentId": "xA7doHCb-h",
+              "parentId": "gFNaKERMK0",
               "x": -16.924999237060547,
               "y": -45.005001068115234
             }
           },
           {
-            "id": "64Fs4nPmjX",
+            "id": "aMIKrCRZeo",
             "type": "CubicDetachedVertex",
             "props": {
-              "parentId": "xA7doHCb-h",
+              "parentId": "gFNaKERMK0",
               "x": -33.154998779296875,
               "y": 22.364999771118164,
               "outRotation": 1.8188284635543823,
@@ -529,10 +529,10 @@
             }
           },
           {
-            "id": "LrHZTp65_5",
+            "id": "nzjYWp2man",
             "type": "CubicDetachedVertex",
             "props": {
-              "parentId": "xA7doHCb-h",
+              "parentId": "gFNaKERMK0",
               "x": -28.9950008392334,
               "y": 27.075000762939453,
               "inRotation": 3.1415927410125732,
@@ -540,10 +540,10 @@
             }
           },
           {
-            "id": "3yMUp6g_HB",
+            "id": "HdVa6zhIlz",
             "type": "CubicDetachedVertex",
             "props": {
-              "parentId": "xA7doHCb-h",
+              "parentId": "gFNaKERMK0",
               "x": 2.115000009536743,
               "y": 27.094999313354492,
               "outRotation": 0,
@@ -551,10 +551,10 @@
             }
           },
           {
-            "id": "kvdk-QfDET",
+            "id": "i8UYB4iJ8m",
             "type": "CubicDetachedVertex",
             "props": {
-              "parentId": "xA7doHCb-h",
+              "parentId": "gFNaKERMK0",
               "x": 2.325000047683716,
               "y": 27.145000457763672,
               "inRotation": -2.677945137023926,
@@ -564,10 +564,10 @@
             }
           },
           {
-            "id": "d0o3sfo4IS",
+            "id": "QK6ooZXlxI",
             "type": "CubicDetachedVertex",
             "props": {
-              "parentId": "xA7doHCb-h",
+              "parentId": "gFNaKERMK0",
               "x": 2.494999885559082,
               "y": 27.28499984741211,
               "inRotation": -2.158798933029175,
@@ -577,10 +577,10 @@
             }
           },
           {
-            "id": "U50n-qsSa4",
+            "id": "xxhGuFjr6H",
             "type": "CubicDetachedVertex",
             "props": {
-              "parentId": "xA7doHCb-h",
+              "parentId": "gFNaKERMK0",
               "x": 2.5950000286102295,
               "y": 27.485000610351562,
               "inRotation": -1.8490959405899048,
@@ -590,10 +590,10 @@
             }
           },
           {
-            "id": "Y6xKDZEDTB",
+            "id": "HHgGc8tt1p",
             "type": "CubicDetachedVertex",
             "props": {
-              "parentId": "xA7doHCb-h",
+              "parentId": "gFNaKERMK0",
               "x": 2.5950000286102295,
               "y": 27.704999923706055,
               "inRotation": -1.292496681213379,
@@ -601,19 +601,19 @@
             }
           },
           {
-            "id": "dPMg5fsYlU",
+            "id": "MVWfJ_rmLK",
             "type": "StraightVertex",
             "props": {
-              "parentId": "xA7doHCb-h",
+              "parentId": "gFNaKERMK0",
               "x": -1.5950000286102295,
               "y": 45.005001068115234
             }
           },
           {
-            "id": "Vck8G1aOZ8",
+            "id": "DjQHDSoSyx",
             "type": "CubicDetachedVertex",
             "props": {
-              "parentId": "xA7doHCb-h",
+              "parentId": "gFNaKERMK0",
               "x": 16.985000610351562,
               "y": 45.005001068115234,
               "outRotation": -1.8925468921661377,
@@ -621,10 +621,10 @@
             }
           },
           {
-            "id": "hf859OIBEq",
+            "id": "olP1WEIFKv",
             "type": "CubicDetachedVertex",
             "props": {
-              "parentId": "xA7doHCb-h",
+              "parentId": "gFNaKERMK0",
               "x": 16.985000610351562,
               "y": 44.814998626708984,
               "inRotation": 1.8925468921661377,
@@ -632,10 +632,10 @@
             }
           },
           {
-            "id": "JmiNrM7vbq",
+            "id": "LVmD61a3zO",
             "type": "CubicDetachedVertex",
             "props": {
-              "parentId": "xA7doHCb-h",
+              "parentId": "gFNaKERMK0",
               "x": 33.154998779296875,
               "y": -22.315000534057617,
               "outRotation": -1.322764277458191,
@@ -643,10 +643,10 @@
             }
           },
           {
-            "id": "LGEoizs2A1",
+            "id": "PhlL2KO8lI",
             "type": "CubicDetachedVertex",
             "props": {
-              "parentId": "xA7doHCb-h",
+              "parentId": "gFNaKERMK0",
               "x": 28.9950008392334,
               "y": -27.024999618530273,
               "inRotation": 0,
@@ -654,36 +654,36 @@
             }
           },
           {
-            "id": "iDZZe0NJrU",
+            "id": "QyUvU8DE1G",
             "type": "PointsPath",
             "props": {
-              "parentId": "_3mA2CUKvn",
+              "parentId": "3T9cNXA7qY",
               "isClosed": true
             }
           },
           {
-            "id": "8cKWfsWwun",
+            "id": "XNs5W05hiR",
             "type": "StraightVertex",
             "props": {
-              "parentId": "iDZZe0NJrU",
+              "parentId": "QyUvU8DE1G",
               "x": 33.064998626708984,
               "y": -22.344999313354492
             }
           },
           {
-            "id": "kb7w04B_1T",
+            "id": "z6-BYMrW8P",
             "type": "CubicDetachedVertex",
             "props": {
-              "parentId": "iDZZe0NJrU",
+              "parentId": "QyUvU8DE1G",
               "x": 16.895000457763672,
               "y": 44.78499984741211
             }
           },
           {
-            "id": "8wBjdENOER",
+            "id": "HU3pyNw9fn",
             "type": "CubicDetachedVertex",
             "props": {
-              "parentId": "iDZZe0NJrU",
+              "parentId": "QyUvU8DE1G",
               "x": 16.885000228881836,
               "y": 44.89500045776367,
               "inRotation": -1.5707963705062866,
@@ -691,19 +691,19 @@
             }
           },
           {
-            "id": "cR1FI55Lhn",
+            "id": "dZ39uddH42",
             "type": "StraightVertex",
             "props": {
-              "parentId": "iDZZe0NJrU",
+              "parentId": "QyUvU8DE1G",
               "x": -1.4550000429153442,
               "y": 44.89500045776367
             }
           },
           {
-            "id": "qmQtPK7H14",
+            "id": "no1FX4ll7v",
             "type": "CubicDetachedVertex",
             "props": {
-              "parentId": "iDZZe0NJrU",
+              "parentId": "QyUvU8DE1G",
               "x": 2.7049999237060547,
               "y": 27.725000381469727,
               "outRotation": -1.3521274328231812,
@@ -711,10 +711,10 @@
             }
           },
           {
-            "id": "r31or444yp",
+            "id": "qzdU53HNn8",
             "type": "CubicDetachedVertex",
             "props": {
-              "parentId": "iDZZe0NJrU",
+              "parentId": "QyUvU8DE1G",
               "x": 2.7049999237060547,
               "y": 27.454999923706055,
               "inRotation": 1.3521274328231812,
@@ -724,10 +724,10 @@
             }
           },
           {
-            "id": "SpEgK2g-q3",
+            "id": "32j3XWTF_m",
             "type": "CubicDetachedVertex",
             "props": {
-              "parentId": "iDZZe0NJrU",
+              "parentId": "QyUvU8DE1G",
               "x": 2.5850000381469727,
               "y": 27.21500015258789,
               "inRotation": 0.8621700406074524,
@@ -737,10 +737,10 @@
             }
           },
           {
-            "id": "5YhbN5SQfQ",
+            "id": "3MwLevSnGe",
             "type": "CubicDetachedVertex",
             "props": {
-              "parentId": "iDZZe0NJrU",
+              "parentId": "QyUvU8DE1G",
               "x": 2.375,
               "y": 27.045000076293945,
               "inRotation": 0.46364760398864746,
@@ -750,10 +750,10 @@
             }
           },
           {
-            "id": "sB6gUe_dvZ",
+            "id": "ktEMNSu2Ni",
             "type": "CubicDetachedVertex",
             "props": {
-              "parentId": "iDZZe0NJrU",
+              "parentId": "QyUvU8DE1G",
               "x": 2.115000009536743,
               "y": 26.985000610351562,
               "inRotation": 0,
@@ -761,10 +761,10 @@
             }
           },
           {
-            "id": "N__DUhBUK2",
+            "id": "UH-fyXfSLK",
             "type": "CubicDetachedVertex",
             "props": {
-              "parentId": "iDZZe0NJrU",
+              "parentId": "QyUvU8DE1G",
               "x": -29.0049991607666,
               "y": 26.96500015258789,
               "outRotation": 3.1415927410125732,
@@ -772,10 +772,10 @@
             }
           },
           {
-            "id": "GzdoeTKgfV",
+            "id": "1g2a9nnPAc",
             "type": "CubicDetachedVertex",
             "props": {
-              "parentId": "iDZZe0NJrU",
+              "parentId": "QyUvU8DE1G",
               "x": -32.57500076293945,
               "y": 25.485000610351562,
               "inRotation": 0.9038881063461304,
@@ -785,10 +785,10 @@
             }
           },
           {
-            "id": "AewgVyFZF3",
+            "id": "UiUS22-t6d",
             "type": "CubicDetachedVertex",
             "props": {
-              "parentId": "iDZZe0NJrU",
+              "parentId": "QyUvU8DE1G",
               "x": -33.064998626708984,
               "y": 22.385000228881836,
               "inRotation": 1.8196284770965576,
@@ -796,28 +796,28 @@
             }
           },
           {
-            "id": "s5SC9UsUxn",
+            "id": "UMuSyF3CTr",
             "type": "StraightVertex",
             "props": {
-              "parentId": "iDZZe0NJrU",
+              "parentId": "QyUvU8DE1G",
               "x": -16.844999313354492,
               "y": -44.904998779296875
             }
           },
           {
-            "id": "bObCVk6_8c",
+            "id": "1JNGmLzj5W",
             "type": "StraightVertex",
             "props": {
-              "parentId": "iDZZe0NJrU",
+              "parentId": "QyUvU8DE1G",
               "x": 1.4850000143051147,
               "y": -44.904998779296875
             }
           },
           {
-            "id": "fqFMqngMZI",
+            "id": "zTCpOtj3Ff",
             "type": "CubicDetachedVertex",
             "props": {
-              "parentId": "iDZZe0NJrU",
+              "parentId": "QyUvU8DE1G",
               "x": -11.364999771118164,
               "y": 8.4350004196167,
               "outRotation": 1.789465308189392,
@@ -825,10 +825,10 @@
             }
           },
           {
-            "id": "DLMBs1MzgY",
+            "id": "-ZeuYyiPUH",
             "type": "CubicDetachedVertex",
             "props": {
-              "parentId": "iDZZe0NJrU",
+              "parentId": "QyUvU8DE1G",
               "x": -11.364999771118164,
               "y": 8.704999923706055,
               "inRotation": -1.789465308189392,
@@ -838,10 +838,10 @@
             }
           },
           {
-            "id": "FHE5AhGN1s",
+            "id": "seQoBVkpxV",
             "type": "CubicDetachedVertex",
             "props": {
-              "parentId": "iDZZe0NJrU",
+              "parentId": "QyUvU8DE1G",
               "x": -11.255000114440918,
               "y": 8.944999694824219,
               "inRotation": -2.1910457611083984,
@@ -851,10 +851,10 @@
             }
           },
           {
-            "id": "XZt_bpL_Ni",
+            "id": "bfF-DMiSIx",
             "type": "CubicDetachedVertex",
             "props": {
-              "parentId": "iDZZe0NJrU",
+              "parentId": "QyUvU8DE1G",
               "x": -11.045000076293945,
               "y": 9.114999771118164,
               "inRotation": -2.677945137023926,
@@ -864,10 +864,10 @@
             }
           },
           {
-            "id": "goUEtwzAkK",
+            "id": "Q2Bgm0YUPC",
             "type": "CubicDetachedVertex",
             "props": {
-              "parentId": "iDZZe0NJrU",
+              "parentId": "QyUvU8DE1G",
               "x": -10.78499984741211,
               "y": 9.175000190734863,
               "inRotation": 3.1415927410125732,
@@ -875,10 +875,10 @@
             }
           },
           {
-            "id": "fhzpiJ5Kir",
+            "id": "1D3Er0bA08",
             "type": "CubicDetachedVertex",
             "props": {
-              "parentId": "iDZZe0NJrU",
+              "parentId": "QyUvU8DE1G",
               "x": 6.65500020980835,
               "y": 9.175000190734863,
               "outRotation": 0,
@@ -886,10 +886,10 @@
             }
           },
           {
-            "id": "dBqH9ca6uy",
+            "id": "hVg3yUdULl",
             "type": "CubicDetachedVertex",
             "props": {
-              "parentId": "iDZZe0NJrU",
+              "parentId": "QyUvU8DE1G",
               "x": 7.025000095367432,
               "y": 9.055000305175781,
               "inRotation": 2.4668517112731934,
@@ -899,10 +899,10 @@
             }
           },
           {
-            "id": "K2L_g7hQ-r",
+            "id": "YkGHWZfIjQ",
             "type": "CubicDetachedVertex",
             "props": {
-              "parentId": "iDZZe0NJrU",
+              "parentId": "QyUvU8DE1G",
               "x": 7.235000133514404,
               "y": 8.725000381469727,
               "inRotation": 1.7975951433181763,
@@ -910,10 +910,10 @@
             }
           },
           {
-            "id": "uYhUYDTZ1H",
+            "id": "ZPI_yWdpun",
             "type": "CubicDetachedVertex",
             "props": {
-              "parentId": "iDZZe0NJrU",
+              "parentId": "QyUvU8DE1G",
               "x": 15.755000114440918,
               "y": -26.614999771118164,
               "outRotation": -1.3521274328231812,
@@ -921,10 +921,10 @@
             }
           },
           {
-            "id": "SRwcXvmsDq",
+            "id": "_cmxOQNboZ",
             "type": "CubicDetachedVertex",
             "props": {
-              "parentId": "iDZZe0NJrU",
+              "parentId": "QyUvU8DE1G",
               "x": 15.895000457763672,
               "y": -26.834999084472656,
               "inRotation": 2.432966470718384,
@@ -934,10 +934,10 @@
             }
           },
           {
-            "id": "DpinSw4zzL",
+            "id": "tL-Wm1kIhu",
             "type": "CubicDetachedVertex",
             "props": {
-              "parentId": "iDZZe0NJrU",
+              "parentId": "QyUvU8DE1G",
               "x": 16.145000457763672,
               "y": -26.915000915527344,
               "inRotation": 3.1415927410125732,
@@ -945,10 +945,10 @@
             }
           },
           {
-            "id": "JziCR8P8rf",
+            "id": "QiwcWcfHJF",
             "type": "CubicDetachedVertex",
             "props": {
-              "parentId": "iDZZe0NJrU",
+              "parentId": "QyUvU8DE1G",
               "x": 29.014999389648438,
               "y": -26.915000915527344,
               "outRotation": 0,
@@ -956,10 +956,10 @@
             }
           },
           {
-            "id": "eOCQs2irBL",
+            "id": "5SPIyNU1m3",
             "type": "CubicDetachedVertex",
             "props": {
-              "parentId": "iDZZe0NJrU",
+              "parentId": "QyUvU8DE1G",
               "x": 32.584999084472656,
               "y": -25.434999465942383,
               "inRotation": -2.2377045154571533,
@@ -969,10 +969,10 @@
             }
           },
           {
-            "id": "2JOGVLYyEe",
+            "id": "Y0-7pKNE6z",
             "type": "CubicDetachedVertex",
             "props": {
-              "parentId": "iDZZe0NJrU",
+              "parentId": "QyUvU8DE1G",
               "x": 33.07500076293945,
               "y": -22.334999084472656,
               "inRotation": -1.321964144706726,
@@ -980,18 +980,18 @@
             }
           },
           {
-            "id": "Bb7rLiCnLc",
+            "id": "k-KbH-0Wz-",
             "type": "SolidColor",
             "props": {
-              "parentId": "nDlvVvnd6d",
-              "colorValue": 4292017920
+              "parentId": "P13Jnob1vg",
+              "colorValue": 4283051552
             }
           },
           {
-            "id": "NP0-XQ57Qt",
+            "id": "uBDt8wPqcc",
             "type": "LayoutComponentStyle",
             "props": {
-              "parentId": "ch6yz8uil4",
+              "parentId": "Edvp862qii",
               "marginLeftUnitsValue": 1,
               "marginRightUnitsValue": 1,
               "marginTopUnitsValue": 1,
@@ -1005,14 +1005,14 @@
             }
           },
           {
-            "id": "nDlvVvnd6d",
+            "id": "P13Jnob1vg",
             "type": "Fill",
             "props": {
-              "parentId": "_3mA2CUKvn"
+              "parentId": "3T9cNXA7qY"
             }
           },
           {
-            "id": "nWRdRXvvgs",
+            "id": "ZEupdpQsTf",
             "type": "CubicEaseInterpolator",
             "props": {
               "x1": 0.9800000190734863,
@@ -1020,7 +1020,7 @@
             }
           },
           {
-            "id": "VLx7CoAvBY",
+            "id": "Dx4mVRNUIl",
             "type": "CubicEaseInterpolator",
             "props": {
               "x1": 0.9700000286102295,
@@ -1029,7 +1029,7 @@
             }
           },
           {
-            "id": "VKonCcnVzN",
+            "id": "a8xh14ofq1",
             "type": "CubicEaseInterpolator",
             "props": {
               "x1": 0.5532233119010925,
@@ -1039,7 +1039,7 @@
         ],
         "animations": [
           {
-            "id": "jZBqki9KqV",
+            "id": "5OYSGd8T01",
             "type": "LinearAnimation",
             "props": {
               "name": "ready",
@@ -1047,77 +1047,77 @@
             },
             "children": [
               {
-                "id": "2yk0kqTncM",
+                "id": "AVhyCTsRpB",
                 "type": "KeyedObject",
                 "props": {
-                  "objectId": "iDZZe0NJrU"
+                  "objectId": "QyUvU8DE1G"
                 },
                 "children": [
                   {
-                    "id": "wVKcPltKfk",
+                    "id": "3Ckcr-T-n_",
                     "type": "KeyedProperty",
                     "props": {
                       "propertyKey": 16
                     },
                     "children": [
                       {
-                        "id": "1Hv53FRYhF",
+                        "id": "1PnS0Y43tL",
                         "type": "KeyFrameDouble",
                         "props": {
                           "interpolationType": 2,
-                          "interpolatorId": "nWRdRXvvgs"
+                          "interpolatorId": "ZEupdpQsTf"
                         }
                       }
                     ]
                   },
                   {
-                    "id": "bhYeNMEShu",
+                    "id": "RIpcJuDlD3",
                     "type": "KeyedProperty",
                     "props": {
                       "propertyKey": 17
                     },
                     "children": [
                       {
-                        "id": "sTRoDAdAzF",
+                        "id": "FctUftiSgb",
                         "type": "KeyFrameDouble",
                         "props": {
                           "interpolationType": 2,
-                          "interpolatorId": "nWRdRXvvgs"
+                          "interpolatorId": "ZEupdpQsTf"
                         }
                       }
                     ]
                   },
                   {
-                    "id": "LkckUbIk8U",
+                    "id": "dVLATon7su",
                     "type": "KeyedProperty",
                     "props": {
                       "propertyKey": 13
                     },
                     "children": [
                       {
-                        "id": "cqttV0aRuK",
+                        "id": "eFksuR5UeC",
                         "type": "KeyFrameDouble",
                         "props": {
                           "interpolationType": 2,
-                          "interpolatorId": "nWRdRXvvgs",
+                          "interpolatorId": "ZEupdpQsTf",
                           "value": -2.994999885559082
                         }
                       }
                     ]
                   },
                   {
-                    "id": "2qn-3AZlzN",
+                    "id": "dUZHbwCoqi",
                     "type": "KeyedProperty",
                     "props": {
                       "propertyKey": 14
                     },
                     "children": [
                       {
-                        "id": "z7uQUXOB4y",
+                        "id": "cQOlXAJAJd",
                         "type": "KeyFrameDouble",
                         "props": {
                           "interpolationType": 2,
-                          "interpolatorId": "nWRdRXvvgs",
+                          "interpolatorId": "ZEupdpQsTf",
                           "value": 18.224000930786133
                         }
                       }
@@ -1126,59 +1126,59 @@
                 ]
               },
               {
-                "id": "PidSIM2RC1",
+                "id": "jjgumRgW7W",
                 "type": "KeyedObject",
                 "props": {
-                  "objectId": "XMpcJ7fRbq"
+                  "objectId": "auMZquXCDs"
                 },
                 "children": [
                   {
-                    "id": "H4ufmS1W3q",
+                    "id": "31_mV6IgkE",
                     "type": "KeyedProperty",
                     "props": {
                       "propertyKey": 16
                     },
                     "children": [
                       {
-                        "id": "gtpjV5WSRQ",
+                        "id": "-aY0_Z8f3Y",
                         "type": "KeyFrameDouble",
                         "props": {
                           "interpolationType": 2,
-                          "interpolatorId": "VLx7CoAvBY"
+                          "interpolatorId": "Dx4mVRNUIl"
                         }
                       }
                     ]
                   },
                   {
-                    "id": "sq-rJKu-eD",
+                    "id": "-Zt-ttcWeX",
                     "type": "KeyedProperty",
                     "props": {
                       "propertyKey": 17
                     },
                     "children": [
                       {
-                        "id": "LB_eEvRT09",
+                        "id": "LhpeGcbCgY",
                         "type": "KeyFrameDouble",
                         "props": {
                           "interpolationType": 2,
-                          "interpolatorId": "VLx7CoAvBY"
+                          "interpolatorId": "Dx4mVRNUIl"
                         }
                       }
                     ]
                   },
                   {
-                    "id": "Wbj5CQUKu9",
+                    "id": "wtkbgJoIEP",
                     "type": "KeyedProperty",
                     "props": {
                       "propertyKey": 14
                     },
                     "children": [
                       {
-                        "id": "g9R9iEyyhA",
+                        "id": "ic6pktGpqv",
                         "type": "KeyFrameDouble",
                         "props": {
                           "interpolationType": 2,
-                          "interpolatorId": "VLx7CoAvBY",
+                          "interpolatorId": "Dx4mVRNUIl",
                           "value": 18
                         }
                       }
@@ -1187,42 +1187,42 @@
                 ]
               },
               {
-                "id": "0I5b6gj6mI",
+                "id": "7E9U9P6Nzc",
                 "type": "KeyedObject",
                 "props": {
-                  "objectId": "ZSzR9I4URo"
+                  "objectId": "UFvH_O7pnD"
                 },
                 "children": [
                   {
-                    "id": "kw_EH2MWWY",
+                    "id": "0Ub6FAkm2x",
                     "type": "KeyedProperty",
                     "props": {
                       "propertyKey": 16
                     },
                     "children": [
                       {
-                        "id": "53x3zlWZDu",
+                        "id": "nsYlg7o0MF",
                         "type": "KeyFrameDouble",
                         "props": {
                           "interpolationType": 2,
-                          "interpolatorId": "VKonCcnVzN"
+                          "interpolatorId": "a8xh14ofq1"
                         }
                       }
                     ]
                   },
                   {
-                    "id": "dW2vOW1Bu-",
+                    "id": "BSrdmGTGcw",
                     "type": "KeyedProperty",
                     "props": {
                       "propertyKey": 17
                     },
                     "children": [
                       {
-                        "id": "hjBCtbClaI",
+                        "id": "UzAqh_ud5h",
                         "type": "KeyFrameDouble",
                         "props": {
                           "interpolationType": 2,
-                          "interpolatorId": "VKonCcnVzN"
+                          "interpolatorId": "a8xh14ofq1"
                         }
                       }
                     ]
@@ -1232,7 +1232,7 @@
             ]
           },
           {
-            "id": "zkr-bWFrzj",
+            "id": "ajgqEnI1mb",
             "type": "LinearAnimation",
             "props": {
               "name": "page-out",
@@ -1240,77 +1240,77 @@
             },
             "children": [
               {
-                "id": "0_5IKH72hT",
+                "id": "RmyytRkOU8",
                 "type": "KeyedObject",
                 "props": {
-                  "objectId": "iDZZe0NJrU"
+                  "objectId": "QyUvU8DE1G"
                 },
                 "children": [
                   {
-                    "id": "lVT1Hjmabf",
+                    "id": "LEQQwDT0Kn",
                     "type": "KeyedProperty",
                     "props": {
                       "propertyKey": 16
                     },
                     "children": [
                       {
-                        "id": "95WiYigRRR",
+                        "id": "MeZGZpTaon",
                         "type": "KeyFrameDouble",
                         "props": {
                           "interpolationType": 2,
-                          "interpolatorId": "nWRdRXvvgs"
+                          "interpolatorId": "ZEupdpQsTf"
                         }
                       }
                     ]
                   },
                   {
-                    "id": "d84zsG10bB",
+                    "id": "mBFHi_f8JR",
                     "type": "KeyedProperty",
                     "props": {
                       "propertyKey": 17
                     },
                     "children": [
                       {
-                        "id": "H5BuQmAero",
+                        "id": "csfTH4H7Wh",
                         "type": "KeyFrameDouble",
                         "props": {
                           "interpolationType": 2,
-                          "interpolatorId": "nWRdRXvvgs"
+                          "interpolatorId": "ZEupdpQsTf"
                         }
                       }
                     ]
                   },
                   {
-                    "id": "bSWQqvrsxd",
+                    "id": "sCTSwWrAjG",
                     "type": "KeyedProperty",
                     "props": {
                       "propertyKey": 13
                     },
                     "children": [
                       {
-                        "id": "14w3CBsr1y",
+                        "id": "IgMVu8AhxC",
                         "type": "KeyFrameDouble",
                         "props": {
                           "interpolationType": 2,
-                          "interpolatorId": "nWRdRXvvgs",
+                          "interpolatorId": "ZEupdpQsTf",
                           "value": -2.994999885559082
                         }
                       }
                     ]
                   },
                   {
-                    "id": "nP9YkURzMa",
+                    "id": "TmLuABNcpM",
                     "type": "KeyedProperty",
                     "props": {
                       "propertyKey": 14
                     },
                     "children": [
                       {
-                        "id": "6ldy6epGHh",
+                        "id": "z8pOuCX_XR",
                         "type": "KeyFrameDouble",
                         "props": {
                           "interpolationType": 2,
-                          "interpolatorId": "nWRdRXvvgs",
+                          "interpolatorId": "ZEupdpQsTf",
                           "value": 18.224000930786133
                         }
                       }
@@ -1319,29 +1319,29 @@
                 ]
               },
               {
-                "id": "QX79lFdBIC",
+                "id": "3R3b49k5eA",
                 "type": "KeyedObject",
                 "props": {
-                  "objectId": "XMpcJ7fRbq"
+                  "objectId": "auMZquXCDs"
                 },
                 "children": [
                   {
-                    "id": "Ou9goWHsCj",
+                    "id": "TDg6N_61yO",
                     "type": "KeyedProperty",
                     "props": {
                       "propertyKey": 16
                     },
                     "children": [
                       {
-                        "id": "KqfsUaAp3m",
+                        "id": "IStqDyL7DG",
                         "type": "KeyFrameDouble",
                         "props": {
                           "interpolationType": 2,
-                          "interpolatorId": "VLx7CoAvBY"
+                          "interpolatorId": "Dx4mVRNUIl"
                         }
                       },
                       {
-                        "id": "Rm30ANpkbt",
+                        "id": "CB9XlCI33w",
                         "type": "KeyFrameDouble",
                         "props": {
                           "frame": 38,
@@ -1352,22 +1352,22 @@
                     ]
                   },
                   {
-                    "id": "8wuMxsYK0h",
+                    "id": "wpHL8h5jCL",
                     "type": "KeyedProperty",
                     "props": {
                       "propertyKey": 17
                     },
                     "children": [
                       {
-                        "id": "V2zsx3slHE",
+                        "id": "-8OPOQsG9k",
                         "type": "KeyFrameDouble",
                         "props": {
                           "interpolationType": 2,
-                          "interpolatorId": "VLx7CoAvBY"
+                          "interpolatorId": "Dx4mVRNUIl"
                         }
                       },
                       {
-                        "id": "0HsgqmE7pt",
+                        "id": "7litUSO9l7",
                         "type": "KeyFrameDouble",
                         "props": {
                           "frame": 38,
@@ -1378,23 +1378,23 @@
                     ]
                   },
                   {
-                    "id": "jPGh9U3WKT",
+                    "id": "LD_58RKVSS",
                     "type": "KeyedProperty",
                     "props": {
                       "propertyKey": 14
                     },
                     "children": [
                       {
-                        "id": "oFprZQH3wR",
+                        "id": "JM5JIEVxm-",
                         "type": "KeyFrameDouble",
                         "props": {
                           "interpolationType": 2,
-                          "interpolatorId": "VLx7CoAvBY",
+                          "interpolatorId": "Dx4mVRNUIl",
                           "value": 18
                         }
                       },
                       {
-                        "id": "Yqk5mM9w-v",
+                        "id": "ZydnrEqsoK",
                         "type": "KeyFrameDouble",
                         "props": {
                           "frame": 38,
@@ -1407,21 +1407,21 @@
                 ]
               },
               {
-                "id": "bxXi2hEBBr",
+                "id": "rHLyYd6rNs",
                 "type": "KeyedObject",
                 "props": {
-                  "objectId": "7KZKG6LNKF"
+                  "objectId": "gR_WXNF3zZ"
                 },
                 "children": [
                   {
-                    "id": "_KjicLACLi",
+                    "id": "nzyAIdChed",
                     "type": "KeyedProperty",
                     "props": {
                       "propertyKey": 401
                     },
                     "children": [
                       {
-                        "id": "AZQ_pFOCKx",
+                        "id": "0w5OByfTr1",
                         "type": "KeyFrameCallback",
                         "props": {
                           "frame": 8
@@ -1432,30 +1432,30 @@
                 ]
               },
               {
-                "id": "EIIvvMq5vh",
+                "id": "oewddI10xZ",
                 "type": "KeyedObject",
                 "props": {
-                  "objectId": "ZSzR9I4URo"
+                  "objectId": "UFvH_O7pnD"
                 },
                 "children": [
                   {
-                    "id": "SVB30dwMqG",
+                    "id": "rU_aLuBIpc",
                     "type": "KeyedProperty",
                     "props": {
                       "propertyKey": 16
                     },
                     "children": [
                       {
-                        "id": "TB1c8a5Z3Y",
+                        "id": "_rSLmeXmN5",
                         "type": "KeyFrameDouble",
                         "props": {
                           "frame": 8,
                           "interpolationType": 2,
-                          "interpolatorId": "VKonCcnVzN"
+                          "interpolatorId": "a8xh14ofq1"
                         }
                       },
                       {
-                        "id": "DNr6nt_nMw",
+                        "id": "HCxDSY-xdd",
                         "type": "KeyFrameDouble",
                         "props": {
                           "frame": 31,
@@ -1466,23 +1466,23 @@
                     ]
                   },
                   {
-                    "id": "iLyio9Azim",
+                    "id": "SO4aaWqeqY",
                     "type": "KeyedProperty",
                     "props": {
                       "propertyKey": 17
                     },
                     "children": [
                       {
-                        "id": "qBOY3R2jsI",
+                        "id": "K6nKVqUqVQ",
                         "type": "KeyFrameDouble",
                         "props": {
                           "frame": 8,
                           "interpolationType": 2,
-                          "interpolatorId": "VKonCcnVzN"
+                          "interpolatorId": "a8xh14ofq1"
                         }
                       },
                       {
-                        "id": "H2wFdf3uuj",
+                        "id": "BwPW79FjBA",
                         "type": "KeyFrameDouble",
                         "props": {
                           "frame": 31,
@@ -1497,7 +1497,7 @@
             ]
           },
           {
-            "id": "y_iHvWpABk",
+            "id": "jxlOJqyC8S",
             "type": "LinearAnimation",
             "props": {
               "name": "page-load-state",
@@ -1505,77 +1505,77 @@
             },
             "children": [
               {
-                "id": "k9FdhpK9Vo",
+                "id": "Bh2TpKZW_M",
                 "type": "KeyedObject",
                 "props": {
-                  "objectId": "iDZZe0NJrU"
+                  "objectId": "QyUvU8DE1G"
                 },
                 "children": [
                   {
-                    "id": "AWvQD2sdVw",
+                    "id": "WIrTIucaLi",
                     "type": "KeyedProperty",
                     "props": {
                       "propertyKey": 16
                     },
                     "children": [
                       {
-                        "id": "HAmfdStcYl",
+                        "id": "0OOF6VElyd",
                         "type": "KeyFrameDouble",
                         "props": {
                           "interpolationType": 2,
-                          "interpolatorId": "nWRdRXvvgs"
+                          "interpolatorId": "ZEupdpQsTf"
                         }
                       }
                     ]
                   },
                   {
-                    "id": "eDC5ztID4D",
+                    "id": "qC0TJuAKuV",
                     "type": "KeyedProperty",
                     "props": {
                       "propertyKey": 17
                     },
                     "children": [
                       {
-                        "id": "7gQWQemu5R",
+                        "id": "IumTf7TzP0",
                         "type": "KeyFrameDouble",
                         "props": {
                           "interpolationType": 2,
-                          "interpolatorId": "nWRdRXvvgs"
+                          "interpolatorId": "ZEupdpQsTf"
                         }
                       }
                     ]
                   },
                   {
-                    "id": "P-VVOvAWWz",
+                    "id": "7zjMH0zFj8",
                     "type": "KeyedProperty",
                     "props": {
                       "propertyKey": 13
                     },
                     "children": [
                       {
-                        "id": "gF9kYw457A",
+                        "id": "ydYjKQrPPZ",
                         "type": "KeyFrameDouble",
                         "props": {
                           "interpolationType": 2,
-                          "interpolatorId": "nWRdRXvvgs",
+                          "interpolatorId": "ZEupdpQsTf",
                           "value": -2.994999885559082
                         }
                       }
                     ]
                   },
                   {
-                    "id": "y0FyI9Jcbh",
+                    "id": "om2ZGWK1qk",
                     "type": "KeyedProperty",
                     "props": {
                       "propertyKey": 14
                     },
                     "children": [
                       {
-                        "id": "nJYhvTb8gN",
+                        "id": "gfTo_-3-Xr",
                         "type": "KeyFrameDouble",
                         "props": {
                           "interpolationType": 2,
-                          "interpolatorId": "nWRdRXvvgs",
+                          "interpolatorId": "ZEupdpQsTf",
                           "value": 18.224000930786133
                         }
                       }
@@ -1584,21 +1584,21 @@
                 ]
               },
               {
-                "id": "rvJq_S1Des",
+                "id": "sKzaCRok0m",
                 "type": "KeyedObject",
                 "props": {
-                  "objectId": "7KZKG6LNKF"
+                  "objectId": "gR_WXNF3zZ"
                 },
                 "children": [
                   {
-                    "id": "WwFWcDo3Ns",
+                    "id": "MdL_Rz5eNT",
                     "type": "KeyedProperty",
                     "props": {
                       "propertyKey": 401
                     },
                     "children": [
                       {
-                        "id": "GmTZ8rWaD3",
+                        "id": "2lrLINf_u6",
                         "type": "KeyFrameCallback",
                         "props": {}
                       }
@@ -1607,21 +1607,21 @@
                 ]
               },
               {
-                "id": "D7xF6stJmn",
+                "id": "IjDu8vEMNu",
                 "type": "KeyedObject",
                 "props": {
-                  "objectId": "XMpcJ7fRbq"
+                  "objectId": "auMZquXCDs"
                 },
                 "children": [
                   {
-                    "id": "MCGVHcSIxz",
+                    "id": "j5_4N_UYSs",
                     "type": "KeyedProperty",
                     "props": {
                       "propertyKey": 16
                     },
                     "children": [
                       {
-                        "id": "zIWnJL3186",
+                        "id": "396Am0yAnL",
                         "type": "KeyFrameDouble",
                         "props": {
                           "interpolationType": 1,
@@ -1631,14 +1631,14 @@
                     ]
                   },
                   {
-                    "id": "O09qoKm7Kc",
+                    "id": "cNI26n4WT2",
                     "type": "KeyedProperty",
                     "props": {
                       "propertyKey": 17
                     },
                     "children": [
                       {
-                        "id": "m13Mso-8bN",
+                        "id": "jw_7uxAkXj",
                         "type": "KeyFrameDouble",
                         "props": {
                           "interpolationType": 1,
@@ -1648,14 +1648,14 @@
                     ]
                   },
                   {
-                    "id": "kw6jYYRI_M",
+                    "id": "lx-WkYXuD7",
                     "type": "KeyedProperty",
                     "props": {
                       "propertyKey": 14
                     },
                     "children": [
                       {
-                        "id": "yn447eB9_M",
+                        "id": "fZQgGjWrnQ",
                         "type": "KeyFrameDouble",
                         "props": {
                           "interpolationType": 1,
@@ -1667,21 +1667,21 @@
                 ]
               },
               {
-                "id": "pBO2m7WAJ-",
+                "id": "LLdroP5Fw-",
                 "type": "KeyedObject",
                 "props": {
-                  "objectId": "ZSzR9I4URo"
+                  "objectId": "UFvH_O7pnD"
                 },
                 "children": [
                   {
-                    "id": "xcvm6tTtso",
+                    "id": "BMM3s75KIV",
                     "type": "KeyedProperty",
                     "props": {
                       "propertyKey": 16
                     },
                     "children": [
                       {
-                        "id": "CeI7TS9ycG",
+                        "id": "LUOb4fV0qw",
                         "type": "KeyFrameDouble",
                         "props": {
                           "interpolationType": 1,
@@ -1691,14 +1691,14 @@
                     ]
                   },
                   {
-                    "id": "2KYYUuYtVR",
+                    "id": "DaDxzCqD9A",
                     "type": "KeyedProperty",
                     "props": {
                       "propertyKey": 17
                     },
                     "children": [
                       {
-                        "id": "2sEmnrQkt5",
+                        "id": "E4vwjDW3Yx",
                         "type": "KeyFrameDouble",
                         "props": {
                           "interpolationType": 1,
@@ -1712,7 +1712,7 @@
             ]
           },
           {
-            "id": "_I5R8qpnAf",
+            "id": "PbjTFVJO7B",
             "type": "LinearAnimation",
             "props": {
               "name": "page-in",
@@ -1720,29 +1720,29 @@
             },
             "children": [
               {
-                "id": "7_zfoR-eIl",
+                "id": "r4j8FrInxB",
                 "type": "KeyedObject",
                 "props": {
-                  "objectId": "iDZZe0NJrU"
+                  "objectId": "QyUvU8DE1G"
                 },
                 "children": [
                   {
-                    "id": "NCSB4aGSpe",
+                    "id": "4MHhf-HLwt",
                     "type": "KeyedProperty",
                     "props": {
                       "propertyKey": 16
                     },
                     "children": [
                       {
-                        "id": "smIvCP28r5",
+                        "id": "vqbo3AScHX",
                         "type": "KeyFrameDouble",
                         "props": {
                           "interpolationType": 2,
-                          "interpolatorId": "nWRdRXvvgs"
+                          "interpolatorId": "ZEupdpQsTf"
                         }
                       },
                       {
-                        "id": "ocixS7ChVh",
+                        "id": "6eDjHiIgwz",
                         "type": "KeyFrameDouble",
                         "props": {
                           "frame": 31,
@@ -1753,22 +1753,22 @@
                     ]
                   },
                   {
-                    "id": "E-FA8DRrtd",
+                    "id": "rCJDW1UBrE",
                     "type": "KeyedProperty",
                     "props": {
                       "propertyKey": 17
                     },
                     "children": [
                       {
-                        "id": "ekkoB72CoV",
+                        "id": "M08dVraW1E",
                         "type": "KeyFrameDouble",
                         "props": {
                           "interpolationType": 2,
-                          "interpolatorId": "nWRdRXvvgs"
+                          "interpolatorId": "ZEupdpQsTf"
                         }
                       },
                       {
-                        "id": "KzVH6VwHw_",
+                        "id": "BOjwsGTMY5",
                         "type": "KeyFrameDouble",
                         "props": {
                           "frame": 31,
@@ -1779,23 +1779,23 @@
                     ]
                   },
                   {
-                    "id": "0xbWVGcYkz",
+                    "id": "h3Au-1Olag",
                     "type": "KeyedProperty",
                     "props": {
                       "propertyKey": 13
                     },
                     "children": [
                       {
-                        "id": "o3XQSDboaO",
+                        "id": "qh9qGjdjAA",
                         "type": "KeyFrameDouble",
                         "props": {
                           "interpolationType": 2,
-                          "interpolatorId": "nWRdRXvvgs",
+                          "interpolatorId": "ZEupdpQsTf",
                           "value": -2.994999885559082
                         }
                       },
                       {
-                        "id": "WbKx0GXNgV",
+                        "id": "zfB9ZZu4DG",
                         "type": "KeyFrameDouble",
                         "props": {
                           "frame": 31,
@@ -1806,23 +1806,23 @@
                     ]
                   },
                   {
-                    "id": "YsEWm3RWyL",
+                    "id": "ungKEncdfh",
                     "type": "KeyedProperty",
                     "props": {
                       "propertyKey": 14
                     },
                     "children": [
                       {
-                        "id": "paOX7zH00A",
+                        "id": "XViUGZ0OEH",
                         "type": "KeyFrameDouble",
                         "props": {
                           "interpolationType": 2,
-                          "interpolatorId": "nWRdRXvvgs",
+                          "interpolatorId": "ZEupdpQsTf",
                           "value": 18.224000930786133
                         }
                       },
                       {
-                        "id": "4Rn_zlwW79",
+                        "id": "-6chCv9n-t",
                         "type": "KeyFrameDouble",
                         "props": {
                           "frame": 31,
@@ -1834,21 +1834,21 @@
                 ]
               },
               {
-                "id": "Z89mexqQXD",
+                "id": "bKV93YaE7L",
                 "type": "KeyedObject",
                 "props": {
-                  "objectId": "XMpcJ7fRbq"
+                  "objectId": "auMZquXCDs"
                 },
                 "children": [
                   {
-                    "id": "jNQK2Mrong",
+                    "id": "uEbQ8lT8V8",
                     "type": "KeyedProperty",
                     "props": {
                       "propertyKey": 16
                     },
                     "children": [
                       {
-                        "id": "4vEbuWkx0e",
+                        "id": "No2RkUMP_4",
                         "type": "KeyFrameDouble",
                         "props": {
                           "interpolationType": 1,
@@ -1858,14 +1858,14 @@
                     ]
                   },
                   {
-                    "id": "8FeruGfgmq",
+                    "id": "cLUL7i-JJP",
                     "type": "KeyedProperty",
                     "props": {
                       "propertyKey": 17
                     },
                     "children": [
                       {
-                        "id": "CzkitHpxBh",
+                        "id": "TezSQxKqSB",
                         "type": "KeyFrameDouble",
                         "props": {
                           "interpolationType": 1,
@@ -1875,14 +1875,14 @@
                     ]
                   },
                   {
-                    "id": "mNTV2lOZUI",
+                    "id": "c-VMPp6a3g",
                     "type": "KeyedProperty",
                     "props": {
                       "propertyKey": 14
                     },
                     "children": [
                       {
-                        "id": "TrrLVo7PA-",
+                        "id": "snthU2_dYl",
                         "type": "KeyFrameDouble",
                         "props": {
                           "interpolationType": 1,
@@ -1894,21 +1894,21 @@
                 ]
               },
               {
-                "id": "sp6KvSEG1W",
+                "id": "nwrV-ZK3hx",
                 "type": "KeyedObject",
                 "props": {
-                  "objectId": "ZSzR9I4URo"
+                  "objectId": "UFvH_O7pnD"
                 },
                 "children": [
                   {
-                    "id": "YtMSislDTE",
+                    "id": "fozpp7wNG0",
                     "type": "KeyedProperty",
                     "props": {
                       "propertyKey": 16
                     },
                     "children": [
                       {
-                        "id": "xw3C7IOzP3",
+                        "id": "N9V8VTeZgn",
                         "type": "KeyFrameDouble",
                         "props": {
                           "interpolationType": 1,
@@ -1918,14 +1918,14 @@
                     ]
                   },
                   {
-                    "id": "HR1Ur-hzp6",
+                    "id": "0xesRqb24W",
                     "type": "KeyedProperty",
                     "props": {
                       "propertyKey": 17
                     },
                     "children": [
                       {
-                        "id": "c2VyyCPC_x",
+                        "id": "cl4to_U9Ww",
                         "type": "KeyFrameDouble",
                         "props": {
                           "interpolationType": 1,
@@ -1941,59 +1941,59 @@
         ],
         "stateMachines": [
           {
-            "id": "5L8d8MdBTf",
+            "id": "TGYPiCzacc",
             "type": "StateMachine",
             "props": {
               "name": "page-transition"
             },
             "children": [
               {
-                "id": "mIBtiziUp8",
+                "id": "ErBL6hRki2",
                 "type": "StateMachineBool",
                 "props": {
                   "name": "initial"
                 }
               },
               {
-                "id": "bG1IZr35j8",
+                "id": "veoz8R2z7D",
                 "type": "StateMachineBool",
                 "props": {
                   "name": "transition-out"
                 }
               },
               {
-                "id": "caICEugPeo",
+                "id": "9iIiJRww-O",
                 "type": "StateMachineBool",
                 "props": {
                   "name": "transition-in"
                 }
               },
               {
-                "id": "TJR3ygscAX",
+                "id": "-Y2QCvfx5b",
                 "type": "StateMachineLayer",
                 "props": {
                   "name": "page-transition"
                 },
                 "children": [
                   {
-                    "id": "-rLCZbTBeC",
+                    "id": "JMe1ZYWLrs",
                     "type": "AnimationState",
                     "props": {
-                      "animationId": "_I5R8qpnAf"
+                      "animationId": "PbjTFVJO7B"
                     },
                     "children": [
                       {
-                        "id": "RBnFCpHP4s",
+                        "id": "NnFh5zOB5-",
                         "type": "StateMachineFireEvent",
                         "props": {
-                          "eventId": "I_KIvkGdGQ"
+                          "eventId": "RnOS-1MNOX"
                         }
                       },
                       {
-                        "id": "95TAc8C04K",
+                        "id": "TeUlcMc4UI",
                         "type": "StateTransition",
                         "props": {
-                          "stateToId": "MI9bJR57Pa",
+                          "stateToId": "U7Q6qIboRW",
                           "flags": 12,
                           "exitTime": 100
                         }
@@ -2001,31 +2001,31 @@
                     ]
                   },
                   {
-                    "id": "x1oYjfmEA4",
+                    "id": "e4DwqRkJ1b",
                     "type": "AnimationState",
                     "props": {
-                      "animationId": "y_iHvWpABk"
+                      "animationId": "jxlOJqyC8S"
                     },
                     "children": [
                       {
-                        "id": "iwe0nAMF2T",
+                        "id": "z5-7Ywi4zv",
                         "type": "StateMachineFireEvent",
                         "props": {
-                          "eventId": "U4SBp-4Y2O"
+                          "eventId": "M75wK4s7eI"
                         }
                       },
                       {
-                        "id": "iZGKg3Zeq-",
+                        "id": "DccmBMU9fn",
                         "type": "StateTransition",
                         "props": {
-                          "stateToId": "-rLCZbTBeC"
+                          "stateToId": "JMe1ZYWLrs"
                         },
                         "children": [
                           {
-                            "id": "XZpfPryk6i",
+                            "id": "Qh1D3LhTof",
                             "type": "TransitionBoolCondition",
                             "props": {
-                              "inputId": "caICEugPeo"
+                              "inputId": "9iIiJRww-O"
                             }
                           }
                         ]
@@ -2033,33 +2033,33 @@
                     ]
                   },
                   {
-                    "id": "oplVUORaZz",
+                    "id": "te0sz_HZ5j",
                     "type": "AnimationState",
                     "props": {
-                      "animationId": "zkr-bWFrzj"
+                      "animationId": "ajgqEnI1mb"
                     },
                     "children": [
                       {
-                        "id": "_hIyn_pMIC",
+                        "id": "soElZKmLpt",
                         "type": "StateMachineFireEvent",
                         "props": {
-                          "eventId": "I_KIvkGdGQ"
+                          "eventId": "RnOS-1MNOX"
                         }
                       },
                       {
-                        "id": "uwTT_OpVSb",
+                        "id": "A6K91s7uhN",
                         "type": "StateTransition",
                         "props": {
-                          "stateToId": "-rLCZbTBeC",
+                          "stateToId": "JMe1ZYWLrs",
                           "flags": 12,
                           "exitTime": 100
                         },
                         "children": [
                           {
-                            "id": "7oBB-ZQbtC",
+                            "id": "uXj36VIhuJ",
                             "type": "TransitionBoolCondition",
                             "props": {
-                              "inputId": "caICEugPeo"
+                              "inputId": "9iIiJRww-O"
                             }
                           }
                         ]
@@ -2067,40 +2067,40 @@
                     ]
                   },
                   {
-                    "id": "MI9bJR57Pa",
+                    "id": "U7Q6qIboRW",
                     "type": "AnimationState",
                     "props": {
-                      "animationId": "jZBqki9KqV"
+                      "animationId": "5OYSGd8T01"
                     },
                     "children": [
                       {
-                        "id": "SyMV8Rg6kG",
+                        "id": "0GEJjCR9vu",
                         "type": "StateTransition",
                         "props": {
-                          "stateToId": "oplVUORaZz"
+                          "stateToId": "te0sz_HZ5j"
                         },
                         "children": [
                           {
-                            "id": "uDXaGh9p2f",
+                            "id": "sVbH0HaHlY",
                             "type": "TransitionBoolCondition",
                             "props": {
-                              "inputId": "bG1IZr35j8"
+                              "inputId": "veoz8R2z7D"
                             }
                           }
                         ]
                       },
                       {
-                        "id": "yi0dpg-v2y",
+                        "id": "2mJqbNsppT",
                         "type": "StateTransition",
                         "props": {
-                          "stateToId": "x1oYjfmEA4"
+                          "stateToId": "e4DwqRkJ1b"
                         },
                         "children": [
                           {
-                            "id": "hITXwqVr8o",
+                            "id": "MwJYsyG7xP",
                             "type": "TransitionBoolCondition",
                             "props": {
-                              "inputId": "mIBtiziUp8"
+                              "inputId": "ErBL6hRki2"
                             }
                           }
                         ]
@@ -2108,34 +2108,34 @@
                     ]
                   },
                   {
-                    "id": "Is2PKLKRWl",
+                    "id": "Z7C5hYBfDQ",
                     "type": "AnyState",
                     "props": {}
                   },
                   {
-                    "id": "y4sJ1xnAKS",
+                    "id": "a5bchfc0IE",
                     "type": "EntryState",
                     "props": {},
                     "children": [
                       {
-                        "id": "m679OBvb2Z",
+                        "id": "L6IdRoKWbD",
                         "type": "StateTransition",
                         "props": {
-                          "stateToId": "MI9bJR57Pa"
+                          "stateToId": "U7Q6qIboRW"
                         }
                       },
                       {
-                        "id": "JDAZ1grqK2",
+                        "id": "RMwMRGw2Wf",
                         "type": "StateTransition",
                         "props": {
-                          "stateToId": "x1oYjfmEA4"
+                          "stateToId": "e4DwqRkJ1b"
                         },
                         "children": [
                           {
-                            "id": "fDqu2kls-d",
+                            "id": "nA-atsZK-O",
                             "type": "TransitionBoolCondition",
                             "props": {
-                              "inputId": "mIBtiziUp8"
+                              "inputId": "ErBL6hRki2"
                             }
                           }
                         ]
@@ -2143,55 +2143,55 @@
                     ]
                   },
                   {
-                    "id": "Lebo5qAy_F",
+                    "id": "YRZXqtMofL",
                     "type": "ExitState",
                     "props": {}
                   }
                 ]
               },
               {
-                "id": "Tbn-VkvROk",
+                "id": "_FXD-Mw5xL",
                 "type": "StateMachineListenerSingle",
                 "props": {
                   "name": "remove-page-load",
-                  "targetId": "ch6yz8uil4",
+                  "targetId": "Edvp862qii",
                   "listenerTypeValue": 5,
-                  "eventId": "U4SBp-4Y2O"
+                  "eventId": "M75wK4s7eI"
                 },
                 "children": [
                   {
-                    "id": "wztu2-CLJE",
+                    "id": "jBfc2OLwEx",
                     "type": "ListenerBoolChange",
                     "props": {
-                      "inputId": "mIBtiziUp8",
+                      "inputId": "ErBL6hRki2",
                       "value": 0
                     }
                   }
                 ]
               },
               {
-                "id": "W5yBRjhbKJ",
+                "id": "0OKXIKqu0t",
                 "type": "StateMachineListenerSingle",
                 "props": {
                   "name": "remove-booleans",
-                  "targetId": "ch6yz8uil4",
+                  "targetId": "Edvp862qii",
                   "listenerTypeValue": 5,
-                  "eventId": "I_KIvkGdGQ"
+                  "eventId": "RnOS-1MNOX"
                 },
                 "children": [
                   {
-                    "id": "2kKn_yovLr",
+                    "id": "q5Zoi5JZ41",
                     "type": "ListenerBoolChange",
                     "props": {
-                      "inputId": "caICEugPeo",
+                      "inputId": "9iIiJRww-O",
                       "value": 0
                     }
                   },
                   {
-                    "id": "xOleU_bEzC",
+                    "id": "BNm1g319RI",
                     "type": "ListenerBoolChange",
                     "props": {
-                      "inputId": "bG1IZr35j8",
+                      "inputId": "veoz8R2z7D",
                       "value": 0
                     }
                   }
@@ -2202,16 +2202,16 @@
         ]
       },
       {
-        "id": "42OXuwylie",
+        "id": "j9zUpf-488",
         "artboard": {
-          "id": "42OXuwylie",
+          "id": "j9zUpf-488",
           "type": "Artboard",
           "props": {
             "x": 5544,
             "width": 82,
             "height": 90,
-            "styleId": "AOqdeISElh",
-            "defaultStateMachineId": "KY8TlQRrHA",
+            "styleId": "zPxCFsBgnt",
+            "defaultStateMachineId": "AaESPbnOx1",
             "name": "luca-wordmark"
           },
           "ui": {
@@ -2221,18 +2221,18 @@
         },
         "objects": [
           {
-            "id": "51NDDi1G2T",
+            "id": "Cqw2hR9eaO",
             "type": "Event",
             "props": {
               "name": "booleans-false",
-              "parentId": "42OXuwylie"
+              "parentId": "j9zUpf-488"
             }
           },
           {
-            "id": "AOqdeISElh",
+            "id": "zPxCFsBgnt",
             "type": "LayoutComponentStyle",
             "props": {
-              "parentId": "42OXuwylie",
+              "parentId": "j9zUpf-488",
               "marginLeftUnitsValue": 1,
               "marginRightUnitsValue": 1,
               "marginTopUnitsValue": 1,
@@ -2246,11 +2246,11 @@
             }
           },
           {
-            "id": "noXvsUXBgo",
+            "id": "d1SJPFuRAF",
             "type": "Node",
             "props": {
               "name": "LUCA draw-on wordmark",
-              "parentId": "42OXuwylie",
+              "parentId": "j9zUpf-488",
               "x": 41,
               "y": 45,
               "scaleX": 0.976190447807312,
@@ -2258,89 +2258,89 @@
             }
           },
           {
-            "id": "qbVmh32UxG",
+            "id": "CfsDs5LbX0",
             "type": "Shape",
             "props": {
               "name": "Luca letter A",
-              "parentId": "noXvsUXBgo",
+              "parentId": "d1SJPFuRAF",
               "x": 0,
               "y": 0
             }
           },
           {
-            "id": "arAGjWR7Fc",
+            "id": "YAFXaH3LFc",
             "type": "PointsPath",
             "props": {
               "name": "Luca letter A Path",
-              "parentId": "qbVmh32UxG",
+              "parentId": "CfsDs5LbX0",
               "isClosed": false
             }
           },
           {
-            "id": "oP1DghppHK",
+            "id": "_nMA_z6jLR",
             "type": "StraightVertex",
             "props": {
-              "parentId": "arAGjWR7Fc",
+              "parentId": "YAFXaH3LFc",
               "x": 22,
               "y": 10,
               "radius": 0
             }
           },
           {
-            "id": "pQwyJ7rd-L",
+            "id": "6drjd7o8vA",
             "type": "StraightVertex",
             "props": {
-              "parentId": "arAGjWR7Fc",
+              "parentId": "YAFXaH3LFc",
               "x": 28,
               "y": -12,
               "radius": 0
             }
           },
           {
-            "id": "h0B-FsoVe3",
+            "id": "fOvKzJC-Yg",
             "type": "StraightVertex",
             "props": {
-              "parentId": "arAGjWR7Fc",
+              "parentId": "YAFXaH3LFc",
               "x": 34,
               "y": 10,
               "radius": 0
             }
           },
           {
-            "id": "RZaF4Se5Oq",
+            "id": "tHR8F-pdEA",
             "type": "PointsPath",
             "props": {
               "name": "Luca letter A Path",
-              "parentId": "qbVmh32UxG",
+              "parentId": "CfsDs5LbX0",
               "isClosed": false
             }
           },
           {
-            "id": "u3V7xxRLxJ",
+            "id": "OHM0LG1ohr",
             "type": "StraightVertex",
             "props": {
-              "parentId": "RZaF4Se5Oq",
+              "parentId": "tHR8F-pdEA",
               "x": 24,
               "y": 3,
               "radius": 0
             }
           },
           {
-            "id": "X9WdAzjHNy",
+            "id": "98or_gRwSk",
             "type": "StraightVertex",
             "props": {
-              "parentId": "RZaF4Se5Oq",
+              "parentId": "tHR8F-pdEA",
               "x": 32,
               "y": 3,
               "radius": 0
             }
           },
           {
-            "id": "JQhtJY-qUP",
+            "id": "AiIiq-3lu9",
             "type": "Stroke",
             "props": {
               "name": "Stroke",
-              "parentId": "qbVmh32UxG",
+              "parentId": "CfsDs5LbX0",
               "thickness": 3.799999952316284,
               "cap": 1,
               "join": 1,
@@ -2348,37 +2348,37 @@
             }
           },
           {
-            "id": "Yl2OMIG7za",
+            "id": "_t27oMigPg",
             "type": "SolidColor",
             "props": {
-              "parentId": "JQhtJY-qUP",
-              "colorValue": 4280822816
+              "parentId": "AiIiq-3lu9",
+              "colorValue": 4292017920
             }
           },
           {
-            "id": "Iqz4Gpd2Qp",
+            "id": "5U-OIHuzLp",
             "type": "Shape",
             "props": {
               "name": "Luca letter C",
-              "parentId": "noXvsUXBgo",
+              "parentId": "d1SJPFuRAF",
               "x": 0,
               "y": 0
             }
           },
           {
-            "id": "YF5jkEDJ8S",
+            "id": "uJMzRkcoHq",
             "type": "PointsPath",
             "props": {
               "name": "Luca letter C Path",
-              "parentId": "Iqz4Gpd2Qp",
+              "parentId": "5U-OIHuzLp",
               "isClosed": false
             }
           },
           {
-            "id": "lmIzI3haX1",
+            "id": "5UOXNmQG3R",
             "type": "CubicDetachedVertex",
             "props": {
-              "parentId": "YF5jkEDJ8S",
+              "parentId": "uJMzRkcoHq",
               "x": 17,
               "y": -8,
               "inRotation": 0,
@@ -2388,10 +2388,10 @@
             }
           },
           {
-            "id": "C0_3vK3tJY",
+            "id": "ZD381HlT-d",
             "type": "CubicDetachedVertex",
             "props": {
-              "parentId": "YF5jkEDJ8S",
+              "parentId": "uJMzRkcoHq",
               "x": 8,
               "y": -12,
               "inRotation": 0,
@@ -2401,10 +2401,10 @@
             }
           },
           {
-            "id": "bglpoDtQoT",
+            "id": "xDdd3oJ-D4",
             "type": "CubicDetachedVertex",
             "props": {
-              "parentId": "YF5jkEDJ8S",
+              "parentId": "uJMzRkcoHq",
               "x": 0,
               "y": -1,
               "inRotation": -1.5707963705062866,
@@ -2414,10 +2414,10 @@
             }
           },
           {
-            "id": "Ukt6EsPso_",
+            "id": "DrDRjU5wPG",
             "type": "CubicDetachedVertex",
             "props": {
-              "parentId": "YF5jkEDJ8S",
+              "parentId": "uJMzRkcoHq",
               "x": 9,
               "y": 11,
               "inRotation": 3.1415927410125732,
@@ -2427,10 +2427,10 @@
             }
           },
           {
-            "id": "lfW39RiO3R",
+            "id": "eYAlP38nq6",
             "type": "CubicDetachedVertex",
             "props": {
-              "parentId": "YF5jkEDJ8S",
+              "parentId": "uJMzRkcoHq",
               "x": 18,
               "y": 6,
               "inRotation": 2.158798933029175,
@@ -2440,11 +2440,11 @@
             }
           },
           {
-            "id": "-LTLZhKEoq",
+            "id": "F_J-Kd8-rn",
             "type": "Stroke",
             "props": {
               "name": "Stroke",
-              "parentId": "Iqz4Gpd2Qp",
+              "parentId": "5U-OIHuzLp",
               "thickness": 3.799999952316284,
               "cap": 1,
               "join": 1,
@@ -2452,47 +2452,47 @@
             }
           },
           {
-            "id": "LD1ynpE9ep",
+            "id": "T_-St8L9y1",
             "type": "SolidColor",
             "props": {
-              "parentId": "-LTLZhKEoq",
-              "colorValue": 4280822816
+              "parentId": "F_J-Kd8-rn",
+              "colorValue": 4292017920
             }
           },
           {
-            "id": "h0crkr2zz7",
+            "id": "3MI9lH6tp0",
             "type": "Shape",
             "props": {
               "name": "Luca letter U",
-              "parentId": "noXvsUXBgo",
+              "parentId": "d1SJPFuRAF",
               "x": 0,
               "y": 0
             }
           },
           {
-            "id": "ZHKJZJCQtV",
+            "id": "u8ARYI1vpq",
             "type": "PointsPath",
             "props": {
               "name": "Luca letter U Path",
-              "parentId": "h0crkr2zz7",
+              "parentId": "3MI9lH6tp0",
               "isClosed": false
             }
           },
           {
-            "id": "esB24ofK3r",
+            "id": "wEt45zRTf1",
             "type": "StraightVertex",
             "props": {
-              "parentId": "ZHKJZJCQtV",
+              "parentId": "u8ARYI1vpq",
               "x": -15,
               "y": -11,
               "radius": 0
             }
           },
           {
-            "id": "JFylNQ2D2f",
+            "id": "ZORH4StSiw",
             "type": "CubicDetachedVertex",
             "props": {
-              "parentId": "ZHKJZJCQtV",
+              "parentId": "u8ARYI1vpq",
               "x": -15,
               "y": 2,
               "inRotation": 0,
@@ -2502,10 +2502,10 @@
             }
           },
           {
-            "id": "rrEdEpeojO",
+            "id": "65HpP8rGR-",
             "type": "CubicDetachedVertex",
             "props": {
-              "parentId": "ZHKJZJCQtV",
+              "parentId": "u8ARYI1vpq",
               "x": -3,
               "y": 2,
               "inRotation": 1.5707963705062866,
@@ -2515,21 +2515,21 @@
             }
           },
           {
-            "id": "rX7emmI1IN",
+            "id": "tJ_56w3HJZ",
             "type": "StraightVertex",
             "props": {
-              "parentId": "ZHKJZJCQtV",
+              "parentId": "u8ARYI1vpq",
               "x": -3,
               "y": -11,
               "radius": 0
             }
           },
           {
-            "id": "G-qQhp4Ikp",
+            "id": "bQ3t1OCauo",
             "type": "Stroke",
             "props": {
               "name": "Stroke",
-              "parentId": "h0crkr2zz7",
+              "parentId": "3MI9lH6tp0",
               "thickness": 3.799999952316284,
               "cap": 1,
               "join": 1,
@@ -2537,68 +2537,68 @@
             }
           },
           {
-            "id": "5eB9ae3r-C",
+            "id": "mzULgsW1ji",
             "type": "SolidColor",
             "props": {
-              "parentId": "G-qQhp4Ikp",
-              "colorValue": 4280822816
+              "parentId": "bQ3t1OCauo",
+              "colorValue": 4292017920
             }
           },
           {
-            "id": "sjRFXoDNWp",
+            "id": "To4UciPCNI",
             "type": "Shape",
             "props": {
               "name": "Luca letter L",
-              "parentId": "noXvsUXBgo",
+              "parentId": "d1SJPFuRAF",
               "x": 0,
               "y": 0
             }
           },
           {
-            "id": "DeeKJxTRYK",
+            "id": "o5Vz_OnUoa",
             "type": "PointsPath",
             "props": {
               "name": "Luca letter L Path",
-              "parentId": "sjRFXoDNWp",
+              "parentId": "To4UciPCNI",
               "isClosed": false
             }
           },
           {
-            "id": "TcfUgD63lo",
+            "id": "aLEsreKFKZ",
             "type": "StraightVertex",
             "props": {
-              "parentId": "DeeKJxTRYK",
+              "parentId": "o5Vz_OnUoa",
               "x": -32,
               "y": -11,
               "radius": 0
             }
           },
           {
-            "id": "neN2-YUdBk",
+            "id": "5pNj0eutQq",
             "type": "StraightVertex",
             "props": {
-              "parentId": "DeeKJxTRYK",
+              "parentId": "o5Vz_OnUoa",
               "x": -32,
               "y": 10,
               "radius": 0
             }
           },
           {
-            "id": "LOzn67VG3h",
+            "id": "9Ntu0nKmfb",
             "type": "StraightVertex",
             "props": {
-              "parentId": "DeeKJxTRYK",
+              "parentId": "o5Vz_OnUoa",
               "x": -21,
               "y": 10,
               "radius": 0
             }
           },
           {
-            "id": "S-s5BWxHcc",
+            "id": "WMcRrHHPVm",
             "type": "Stroke",
             "props": {
               "name": "Stroke",
-              "parentId": "sjRFXoDNWp",
+              "parentId": "To4UciPCNI",
               "thickness": 3.799999952316284,
               "cap": 1,
               "join": 1,
@@ -2606,18 +2606,18 @@
             }
           },
           {
-            "id": "qJdiDAZKO5",
+            "id": "lVI8D43YES",
             "type": "SolidColor",
             "props": {
-              "parentId": "S-s5BWxHcc",
-              "colorValue": 4280822816
+              "parentId": "WMcRrHHPVm",
+              "colorValue": 4292017920
             }
           },
           {
-            "id": "ukvq0bldzk",
+            "id": "MxmhXQd5L-",
             "type": "TrimPath",
             "props": {
-              "parentId": "S-s5BWxHcc",
+              "parentId": "WMcRrHHPVm",
               "start": 0,
               "end": 0,
               "offset": 0,
@@ -2625,10 +2625,10 @@
             }
           },
           {
-            "id": "djtis8Y7CB",
+            "id": "BmZNONAV6w",
             "type": "TrimPath",
             "props": {
-              "parentId": "G-qQhp4Ikp",
+              "parentId": "bQ3t1OCauo",
               "start": 0,
               "end": 0,
               "offset": 0,
@@ -2636,10 +2636,10 @@
             }
           },
           {
-            "id": "bsrX4rt6kQ",
+            "id": "E0oJO86EIB",
             "type": "TrimPath",
             "props": {
-              "parentId": "-LTLZhKEoq",
+              "parentId": "F_J-Kd8-rn",
               "start": 0,
               "end": 0,
               "offset": 0,
@@ -2647,10 +2647,10 @@
             }
           },
           {
-            "id": "Equrkwf3QZ",
+            "id": "FXbB-t0ucY",
             "type": "TrimPath",
             "props": {
-              "parentId": "JQhtJY-qUP",
+              "parentId": "AiIiq-3lu9",
               "start": 0,
               "end": 0,
               "offset": 0,
@@ -2660,32 +2660,32 @@
         ],
         "animations": [
           {
-            "id": "R4o-e5z3V5",
+            "id": "fL_mpFlHJY",
             "type": "LinearAnimation",
             "props": {
               "name": "color_dark-green"
             },
             "children": [
               {
-                "id": "ZYEEWOePOt",
+                "id": "qYifvn05BI",
                 "type": "KeyedObject",
                 "props": {
-                  "objectId": "qJdiDAZKO5"
+                  "objectId": "lVI8D43YES"
                 },
                 "children": [
                   {
-                    "id": "Cj8zQHT_4s",
+                    "id": "azZqzs4gKv",
                     "type": "KeyedProperty",
                     "props": {
                       "propertyKey": 37
                     },
                     "children": [
                       {
-                        "id": "qSo3SusX_L",
+                        "id": "-1FFNfxUt3",
                         "type": "KeyFrameColor",
                         "props": {
                           "interpolationType": 1,
-                          "value": 4280822816
+                          "value": 4292017920
                         }
                       }
                     ]
@@ -2693,25 +2693,25 @@
                 ]
               },
               {
-                "id": "GmHmsDsXfI",
+                "id": "8lyy7gwqfz",
                 "type": "KeyedObject",
                 "props": {
-                  "objectId": "5eB9ae3r-C"
+                  "objectId": "mzULgsW1ji"
                 },
                 "children": [
                   {
-                    "id": "vkqq-jTeYn",
+                    "id": "SaF63NSBSn",
                     "type": "KeyedProperty",
                     "props": {
                       "propertyKey": 37
                     },
                     "children": [
                       {
-                        "id": "-3U9O5jJkR",
+                        "id": "ZszgnHt-ju",
                         "type": "KeyFrameColor",
                         "props": {
                           "interpolationType": 1,
-                          "value": 4280822816
+                          "value": 4292017920
                         }
                       }
                     ]
@@ -2719,25 +2719,25 @@
                 ]
               },
               {
-                "id": "V3IcwnTJ73",
+                "id": "MTJL1l9wlW",
                 "type": "KeyedObject",
                 "props": {
-                  "objectId": "LD1ynpE9ep"
+                  "objectId": "T_-St8L9y1"
                 },
                 "children": [
                   {
-                    "id": "E_YKw6RgCQ",
+                    "id": "P2N0DF-ds8",
                     "type": "KeyedProperty",
                     "props": {
                       "propertyKey": 37
                     },
                     "children": [
                       {
-                        "id": "oHfk2gJBmY",
+                        "id": "Z3uOshAlCf",
                         "type": "KeyFrameColor",
                         "props": {
                           "interpolationType": 1,
-                          "value": 4280822816
+                          "value": 4292017920
                         }
                       }
                     ]
@@ -2745,25 +2745,25 @@
                 ]
               },
               {
-                "id": "iEsSQoaaAw",
+                "id": "T6n-gD42bO",
                 "type": "KeyedObject",
                 "props": {
-                  "objectId": "Yl2OMIG7za"
+                  "objectId": "_t27oMigPg"
                 },
                 "children": [
                   {
-                    "id": "2e_G8dVD2q",
+                    "id": "35eqHquABi",
                     "type": "KeyedProperty",
                     "props": {
                       "propertyKey": 37
                     },
                     "children": [
                       {
-                        "id": "bTfW3jxq9y",
+                        "id": "poWb0fjuXk",
                         "type": "KeyFrameColor",
                         "props": {
                           "interpolationType": 1,
-                          "value": 4280822816
+                          "value": 4292017920
                         }
                       }
                     ]
@@ -2773,28 +2773,28 @@
             ]
           },
           {
-            "id": "6FDNT9euGw",
+            "id": "CQEgPHUme-",
             "type": "LinearAnimation",
             "props": {
               "name": "color_lime"
             },
             "children": [
               {
-                "id": "zyf-yfo0Zy",
+                "id": "TOVvnuSx0f",
                 "type": "KeyedObject",
                 "props": {
-                  "objectId": "qJdiDAZKO5"
+                  "objectId": "lVI8D43YES"
                 },
                 "children": [
                   {
-                    "id": "sEr04s0jYx",
+                    "id": "Dgx_bYjsl4",
                     "type": "KeyedProperty",
                     "props": {
                       "propertyKey": 37
                     },
                     "children": [
                       {
-                        "id": "fV-JcLS6Jv",
+                        "id": "5ZgJ6w2wuK",
                         "type": "KeyFrameColor",
                         "props": {
                           "interpolationType": 1,
@@ -2806,21 +2806,21 @@
                 ]
               },
               {
-                "id": "Z3n5hc8m0p",
+                "id": "WMx2T4bVzc",
                 "type": "KeyedObject",
                 "props": {
-                  "objectId": "5eB9ae3r-C"
+                  "objectId": "mzULgsW1ji"
                 },
                 "children": [
                   {
-                    "id": "KuQl-eE0Pg",
+                    "id": "25pmDc6nJ_",
                     "type": "KeyedProperty",
                     "props": {
                       "propertyKey": 37
                     },
                     "children": [
                       {
-                        "id": "6NxQiQ7Ske",
+                        "id": "JYqAqKDSIP",
                         "type": "KeyFrameColor",
                         "props": {
                           "interpolationType": 1,
@@ -2832,21 +2832,21 @@
                 ]
               },
               {
-                "id": "PBcIFxdqMz",
+                "id": "OHUAM7p0PT",
                 "type": "KeyedObject",
                 "props": {
-                  "objectId": "LD1ynpE9ep"
+                  "objectId": "T_-St8L9y1"
                 },
                 "children": [
                   {
-                    "id": "fEzMbmvgY6",
+                    "id": "VwZ9_LSdFW",
                     "type": "KeyedProperty",
                     "props": {
                       "propertyKey": 37
                     },
                     "children": [
                       {
-                        "id": "0XXKLs7JS-",
+                        "id": "bH8O_uehVJ",
                         "type": "KeyFrameColor",
                         "props": {
                           "interpolationType": 1,
@@ -2858,21 +2858,21 @@
                 ]
               },
               {
-                "id": "TgwYEmOhcQ",
+                "id": "j2RrMfxZRb",
                 "type": "KeyedObject",
                 "props": {
-                  "objectId": "Yl2OMIG7za"
+                  "objectId": "_t27oMigPg"
                 },
                 "children": [
                   {
-                    "id": "ZeOkbuW4tE",
+                    "id": "z7MsTuNcXf",
                     "type": "KeyedProperty",
                     "props": {
                       "propertyKey": 37
                     },
                     "children": [
                       {
-                        "id": "1OdNEo0niy",
+                        "id": "3g6JZWsHFu",
                         "type": "KeyFrameColor",
                         "props": {
                           "interpolationType": 1,
@@ -2886,33 +2886,33 @@
             ]
           },
           {
-            "id": "WG8NVU6t51",
+            "id": "i_VmpO-f8k",
             "type": "LinearAnimation",
             "props": {
               "name": "main",
-              "duration": 30,
-              "loopValue": 0,
+              "duration": 90,
+              "loopValue": 1,
               "workStart": 0,
-              "workEnd": 30,
+              "workEnd": 90,
               "enableWorkArea": true
             },
             "children": [
               {
-                "id": "AmFVZTPImp",
+                "id": "OT5xDtKpOe",
                 "type": "KeyedObject",
                 "props": {
-                  "objectId": "ukvq0bldzk"
+                  "objectId": "MxmhXQd5L-"
                 },
                 "children": [
                   {
-                    "id": "N-3Bd0pZQV",
+                    "id": "O1X5SLBcP9",
                     "type": "KeyedProperty",
                     "props": {
                       "propertyKey": 115
                     },
                     "children": [
                       {
-                        "id": "34LNoHpg81",
+                        "id": "O6Z9ywnnrq",
                         "type": "KeyFrameDouble",
                         "props": {
                           "frame": 0,
@@ -2921,10 +2921,19 @@
                         }
                       },
                       {
-                        "id": "okbdjnrCwy",
+                        "id": "D9bqx4Hcg3",
                         "type": "KeyFrameDouble",
                         "props": {
-                          "frame": 7,
+                          "frame": 8,
+                          "value": 1,
+                          "interpolationType": 1
+                        }
+                      },
+                      {
+                        "id": "TMlHramUaJ",
+                        "type": "KeyFrameDouble",
+                        "props": {
+                          "frame": 90,
                           "value": 1,
                           "interpolationType": 1
                         }
@@ -2934,21 +2943,21 @@
                 ]
               },
               {
-                "id": "IbTHcTBZAC",
+                "id": "S61U6h418Y",
                 "type": "KeyedObject",
                 "props": {
-                  "objectId": "djtis8Y7CB"
+                  "objectId": "MxmhXQd5L-"
                 },
                 "children": [
                   {
-                    "id": "7ltW9C0Bcq",
+                    "id": "C1mnFxbJDl",
                     "type": "KeyedProperty",
                     "props": {
-                      "propertyKey": 115
+                      "propertyKey": 114
                     },
                     "children": [
                       {
-                        "id": "L-Y7Hicwkj",
+                        "id": "Hygwq-vqF4",
                         "type": "KeyFrameDouble",
                         "props": {
                           "frame": 0,
@@ -2957,19 +2966,28 @@
                         }
                       },
                       {
-                        "id": "zg8IUa3KJ6",
+                        "id": "6Oc-x1fEBC",
                         "type": "KeyFrameDouble",
                         "props": {
-                          "frame": 7,
+                          "frame": 40,
                           "value": 0,
                           "interpolationType": 1
                         }
                       },
                       {
-                        "id": "mJ2AK2WZhj",
+                        "id": "0elHw4km3m",
                         "type": "KeyFrameDouble",
                         "props": {
-                          "frame": 14,
+                          "frame": 48,
+                          "value": 1,
+                          "interpolationType": 1
+                        }
+                      },
+                      {
+                        "id": "AWm14parS5",
+                        "type": "KeyFrameDouble",
+                        "props": {
+                          "frame": 90,
                           "value": 1,
                           "interpolationType": 1
                         }
@@ -2979,21 +2997,21 @@
                 ]
               },
               {
-                "id": "n8lXskVEFK",
+                "id": "Nnd5c3twIX",
                 "type": "KeyedObject",
                 "props": {
-                  "objectId": "bsrX4rt6kQ"
+                  "objectId": "BmZNONAV6w"
                 },
                 "children": [
                   {
-                    "id": "6uSBHOyF-r",
+                    "id": "wpc3iMCtLw",
                     "type": "KeyedProperty",
                     "props": {
                       "propertyKey": 115
                     },
                     "children": [
                       {
-                        "id": "jKkk7aLIC-",
+                        "id": "OrslT38hZE",
                         "type": "KeyFrameDouble",
                         "props": {
                           "frame": 0,
@@ -3002,19 +3020,28 @@
                         }
                       },
                       {
-                        "id": "oR_nELPcgG",
+                        "id": "mSLRe2nE2q",
                         "type": "KeyFrameDouble",
                         "props": {
-                          "frame": 14,
+                          "frame": 8,
                           "value": 0,
                           "interpolationType": 1
                         }
                       },
                       {
-                        "id": "-hzSI3_AAG",
+                        "id": "U6cM33p4el",
                         "type": "KeyFrameDouble",
                         "props": {
-                          "frame": 21,
+                          "frame": 16,
+                          "value": 1,
+                          "interpolationType": 1
+                        }
+                      },
+                      {
+                        "id": "75HRYp0gil",
+                        "type": "KeyFrameDouble",
+                        "props": {
+                          "frame": 90,
                           "value": 1,
                           "interpolationType": 1
                         }
@@ -3024,21 +3051,21 @@
                 ]
               },
               {
-                "id": "MDgpcw7IKb",
+                "id": "_RXNUBw9Hv",
                 "type": "KeyedObject",
                 "props": {
-                  "objectId": "Equrkwf3QZ"
+                  "objectId": "BmZNONAV6w"
                 },
                 "children": [
                   {
-                    "id": "Oe6vtzB6wn",
+                    "id": "Y1rboeloca",
                     "type": "KeyedProperty",
                     "props": {
-                      "propertyKey": 115
+                      "propertyKey": 114
                     },
                     "children": [
                       {
-                        "id": "s-Wad-ONqC",
+                        "id": "9JKdm8Uxx6",
                         "type": "KeyFrameDouble",
                         "props": {
                           "frame": 0,
@@ -3047,19 +3074,244 @@
                         }
                       },
                       {
-                        "id": "BSFzDIRMVT",
+                        "id": "8PLn-SFkwv",
                         "type": "KeyFrameDouble",
                         "props": {
-                          "frame": 21,
+                          "frame": 48,
                           "value": 0,
                           "interpolationType": 1
                         }
                       },
                       {
-                        "id": "PH28n0yU97",
+                        "id": "Us9Y9nW_in",
                         "type": "KeyFrameDouble",
                         "props": {
-                          "frame": 30,
+                          "frame": 56,
+                          "value": 1,
+                          "interpolationType": 1
+                        }
+                      },
+                      {
+                        "id": "8z2PfoGaX2",
+                        "type": "KeyFrameDouble",
+                        "props": {
+                          "frame": 90,
+                          "value": 1,
+                          "interpolationType": 1
+                        }
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "id": "Nl6h79qFKN",
+                "type": "KeyedObject",
+                "props": {
+                  "objectId": "E0oJO86EIB"
+                },
+                "children": [
+                  {
+                    "id": "6wr4uw1gsW",
+                    "type": "KeyedProperty",
+                    "props": {
+                      "propertyKey": 115
+                    },
+                    "children": [
+                      {
+                        "id": "fEM0gxUSzc",
+                        "type": "KeyFrameDouble",
+                        "props": {
+                          "frame": 0,
+                          "value": 0,
+                          "interpolationType": 1
+                        }
+                      },
+                      {
+                        "id": "_irYd07ITw",
+                        "type": "KeyFrameDouble",
+                        "props": {
+                          "frame": 16,
+                          "value": 0,
+                          "interpolationType": 1
+                        }
+                      },
+                      {
+                        "id": "8D-5sYhY6E",
+                        "type": "KeyFrameDouble",
+                        "props": {
+                          "frame": 24,
+                          "value": 1,
+                          "interpolationType": 1
+                        }
+                      },
+                      {
+                        "id": "S4NA5rdyMt",
+                        "type": "KeyFrameDouble",
+                        "props": {
+                          "frame": 90,
+                          "value": 1,
+                          "interpolationType": 1
+                        }
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "id": "TLToKVyW-b",
+                "type": "KeyedObject",
+                "props": {
+                  "objectId": "E0oJO86EIB"
+                },
+                "children": [
+                  {
+                    "id": "Z5rfEqLhcd",
+                    "type": "KeyedProperty",
+                    "props": {
+                      "propertyKey": 114
+                    },
+                    "children": [
+                      {
+                        "id": "L5Ddj2Bahp",
+                        "type": "KeyFrameDouble",
+                        "props": {
+                          "frame": 0,
+                          "value": 0,
+                          "interpolationType": 1
+                        }
+                      },
+                      {
+                        "id": "M3EVOrSKfA",
+                        "type": "KeyFrameDouble",
+                        "props": {
+                          "frame": 56,
+                          "value": 0,
+                          "interpolationType": 1
+                        }
+                      },
+                      {
+                        "id": "Pnj277xUbm",
+                        "type": "KeyFrameDouble",
+                        "props": {
+                          "frame": 64,
+                          "value": 1,
+                          "interpolationType": 1
+                        }
+                      },
+                      {
+                        "id": "n_hzVhuukr",
+                        "type": "KeyFrameDouble",
+                        "props": {
+                          "frame": 90,
+                          "value": 1,
+                          "interpolationType": 1
+                        }
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "id": "jfkk4EACGC",
+                "type": "KeyedObject",
+                "props": {
+                  "objectId": "FXbB-t0ucY"
+                },
+                "children": [
+                  {
+                    "id": "2UhuPuGiqj",
+                    "type": "KeyedProperty",
+                    "props": {
+                      "propertyKey": 115
+                    },
+                    "children": [
+                      {
+                        "id": "bqXjyRh2ju",
+                        "type": "KeyFrameDouble",
+                        "props": {
+                          "frame": 0,
+                          "value": 0,
+                          "interpolationType": 1
+                        }
+                      },
+                      {
+                        "id": "6Ov3NhJXEV",
+                        "type": "KeyFrameDouble",
+                        "props": {
+                          "frame": 24,
+                          "value": 0,
+                          "interpolationType": 1
+                        }
+                      },
+                      {
+                        "id": "JjzKfzz9eH",
+                        "type": "KeyFrameDouble",
+                        "props": {
+                          "frame": 32,
+                          "value": 1,
+                          "interpolationType": 1
+                        }
+                      },
+                      {
+                        "id": "zdzMWpwtFV",
+                        "type": "KeyFrameDouble",
+                        "props": {
+                          "frame": 90,
+                          "value": 1,
+                          "interpolationType": 1
+                        }
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "id": "sz7-lxA_gz",
+                "type": "KeyedObject",
+                "props": {
+                  "objectId": "FXbB-t0ucY"
+                },
+                "children": [
+                  {
+                    "id": "lqUSy0V4ti",
+                    "type": "KeyedProperty",
+                    "props": {
+                      "propertyKey": 114
+                    },
+                    "children": [
+                      {
+                        "id": "akUJ_Sg3Vs",
+                        "type": "KeyFrameDouble",
+                        "props": {
+                          "frame": 0,
+                          "value": 0,
+                          "interpolationType": 1
+                        }
+                      },
+                      {
+                        "id": "dJldZqlAPU",
+                        "type": "KeyFrameDouble",
+                        "props": {
+                          "frame": 64,
+                          "value": 0,
+                          "interpolationType": 1
+                        }
+                      },
+                      {
+                        "id": "GdHsl6XPs3",
+                        "type": "KeyFrameDouble",
+                        "props": {
+                          "frame": 72,
+                          "value": 1,
+                          "interpolationType": 1
+                        }
+                      },
+                      {
+                        "id": "cEKx_-5tEn",
+                        "type": "KeyFrameDouble",
+                        "props": {
+                          "frame": 90,
                           "value": 1,
                           "interpolationType": 1
                         }
@@ -3073,60 +3325,60 @@
         ],
         "stateMachines": [
           {
-            "id": "KY8TlQRrHA",
+            "id": "AaESPbnOx1",
             "type": "StateMachine",
             "props": {
               "name": "prealoader"
             },
             "children": [
               {
-                "id": "OYdQzmM88x",
+                "id": "t2acjThEHS",
                 "type": "StateMachineTrigger",
                 "props": {
                   "name": "reset"
                 }
               },
               {
-                "id": "6nu2DK_qoc",
+                "id": "5mcQBna9YF",
                 "type": "StateMachineBool",
                 "props": {
                   "name": "color-dark-green"
                 }
               },
               {
-                "id": "ULbP-KTVP5",
+                "id": "m_4sYV4530",
                 "type": "StateMachineBool",
                 "props": {
                   "name": "color-lime"
                 }
               },
               {
-                "id": "Dba0J84bfb",
+                "id": "-BCk63b3-_",
                 "type": "StateMachineLayer",
                 "props": {
                   "name": "main"
                 },
                 "children": [
                   {
-                    "id": "GSAe9j9SHT",
+                    "id": "SEUHPv9E-0",
                     "type": "AnimationState",
                     "props": {
                       "speed": 1.7000000476837158,
-                      "animationId": "WG8NVU6t51"
+                      "animationId": "i_VmpO-f8k"
                     },
                     "children": [
                       {
-                        "id": "4w5MWkAZvU",
+                        "id": "Y_tSeU6SCH",
                         "type": "StateTransition",
                         "props": {
-                          "stateToId": "QK8lPlRuVS"
+                          "stateToId": "xCUpR7KRu7"
                         },
                         "children": [
                           {
-                            "id": "OXgSxYL9_G",
+                            "id": "gUmiaXe2rr",
                             "type": "TransitionTriggerCondition",
                             "props": {
-                              "inputId": "OYdQzmM88x"
+                              "inputId": "t2acjThEHS"
                             }
                           }
                         ]
@@ -3134,25 +3386,25 @@
                     ]
                   },
                   {
-                    "id": "QK8lPlRuVS",
+                    "id": "xCUpR7KRu7",
                     "type": "AnimationState",
                     "props": {
                       "speed": 1.7000000476837158,
-                      "animationId": "WG8NVU6t51"
+                      "animationId": "i_VmpO-f8k"
                     },
                     "children": [
                       {
-                        "id": "SvfhLMh1jm",
+                        "id": "nRtnPqu8me",
                         "type": "StateTransition",
                         "props": {
-                          "stateToId": "GSAe9j9SHT"
+                          "stateToId": "SEUHPv9E-0"
                         },
                         "children": [
                           {
-                            "id": "j4Kk-njxTg",
+                            "id": "EMe7FKWGuW",
                             "type": "TransitionTriggerCondition",
                             "props": {
-                              "inputId": "OYdQzmM88x"
+                              "inputId": "t2acjThEHS"
                             }
                           }
                         ]
@@ -3160,25 +3412,25 @@
                     ]
                   },
                   {
-                    "id": "9gggyBryth",
+                    "id": "z7JvshmzoM",
                     "type": "AnyState",
                     "props": {}
                   },
                   {
-                    "id": "rhZDy5CFtY",
+                    "id": "w8DdPiWzy6",
                     "type": "ExitState",
                     "props": {}
                   },
                   {
-                    "id": "w5B0kyA08Y",
+                    "id": "jtugBhyRBs",
                     "type": "EntryState",
                     "props": {},
                     "children": [
                       {
-                        "id": "k_DA-eGxZI",
+                        "id": "99-lepbBlS",
                         "type": "StateTransition",
                         "props": {
-                          "stateToId": "QK8lPlRuVS"
+                          "stateToId": "xCUpR7KRu7"
                         }
                       }
                     ]
@@ -3186,38 +3438,38 @@
                 ]
               },
               {
-                "id": "a4UycCE-9n",
+                "id": "TnEwXx2GWz",
                 "type": "StateMachineLayer",
                 "props": {
                   "name": "color"
                 },
                 "children": [
                   {
-                    "id": "HM0nSXb1a-",
+                    "id": "9t_nXd0GLX",
                     "type": "AnimationState",
                     "props": {
-                      "animationId": "6FDNT9euGw"
+                      "animationId": "CQEgPHUme-"
                     },
                     "children": [
                       {
-                        "id": "PFAsYKItfJ",
+                        "id": "YlCK7tYdci",
                         "type": "StateMachineFireEvent",
                         "props": {
-                          "eventId": "51NDDi1G2T"
+                          "eventId": "Cqw2hR9eaO"
                         }
                       },
                       {
-                        "id": "M_wa1jFfx2",
+                        "id": "i36IenhQRS",
                         "type": "StateTransition",
                         "props": {
-                          "stateToId": "tEHtEVFgmp"
+                          "stateToId": "ZzKeDMhK4R"
                         },
                         "children": [
                           {
-                            "id": "_QeA34cWRE",
+                            "id": "fla4NEn1pL",
                             "type": "TransitionBoolCondition",
                             "props": {
-                              "inputId": "6nu2DK_qoc"
+                              "inputId": "5mcQBna9YF"
                             }
                           }
                         ]
@@ -3225,31 +3477,31 @@
                     ]
                   },
                   {
-                    "id": "tEHtEVFgmp",
+                    "id": "ZzKeDMhK4R",
                     "type": "AnimationState",
                     "props": {
-                      "animationId": "R4o-e5z3V5"
+                      "animationId": "fL_mpFlHJY"
                     },
                     "children": [
                       {
-                        "id": "26SRo2tde_",
+                        "id": "53avOLtQ_Q",
                         "type": "StateMachineFireEvent",
                         "props": {
-                          "eventId": "51NDDi1G2T"
+                          "eventId": "Cqw2hR9eaO"
                         }
                       },
                       {
-                        "id": "1F827HNp0l",
+                        "id": "_1cryS4Dtg",
                         "type": "StateTransition",
                         "props": {
-                          "stateToId": "HM0nSXb1a-"
+                          "stateToId": "9t_nXd0GLX"
                         },
                         "children": [
                           {
-                            "id": "b_xW-yxQaP",
+                            "id": "UiMEFAeUTB",
                             "type": "TransitionBoolCondition",
                             "props": {
-                              "inputId": "ULbP-KTVP5"
+                              "inputId": "m_4sYV4530"
                             }
                           }
                         ]
@@ -3257,25 +3509,25 @@
                     ]
                   },
                   {
-                    "id": "pRNhB3i1aN",
+                    "id": "XiD5PdrfwZ",
                     "type": "AnyState",
                     "props": {}
                   },
                   {
-                    "id": "LaInYdlUPK",
+                    "id": "tXPyl6SES6",
                     "type": "ExitState",
                     "props": {}
                   },
                   {
-                    "id": "h72CQqs-Ke",
+                    "id": "mJWl4L_ecK",
                     "type": "EntryState",
                     "props": {},
                     "children": [
                       {
-                        "id": "W8qiRA-JMw",
+                        "id": "tjVprZfvS-",
                         "type": "StateTransition",
                         "props": {
-                          "stateToId": "tEHtEVFgmp"
+                          "stateToId": "ZzKeDMhK4R"
                         }
                       }
                     ]
@@ -3283,28 +3535,28 @@
                 ]
               },
               {
-                "id": "4mMZSgv82u",
+                "id": "CiEaObwE1C",
                 "type": "StateMachineListenerSingle",
                 "props": {
                   "name": "booleans-false",
-                  "targetId": "42OXuwylie",
+                  "targetId": "j9zUpf-488",
                   "listenerTypeValue": 5,
-                  "eventId": "51NDDi1G2T"
+                  "eventId": "Cqw2hR9eaO"
                 },
                 "children": [
                   {
-                    "id": "pIGB6jRPdX",
+                    "id": "UcIuwj3eOc",
                     "type": "ListenerBoolChange",
                     "props": {
-                      "inputId": "ULbP-KTVP5",
+                      "inputId": "m_4sYV4530",
                       "value": 0
                     }
                   },
                   {
-                    "id": "dvVVpPDtyY",
+                    "id": "Vci_jMWOZv",
                     "type": "ListenerBoolChange",
                     "props": {
-                      "inputId": "6nu2DK_qoc",
+                      "inputId": "5mcQBna9YF",
                       "value": 0
                     }
                   }
