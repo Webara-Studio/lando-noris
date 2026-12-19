@@ -191,3 +191,28 @@ canvas.gl, .gl-canvas, .gl-background, .gl-wrap { display: none !important; }
   .luca-hero-copy { width: min(40vw, 360px); }
   .home-hero .luca-hero-portrait img { max-width: min(68vw, 680px); }
 }
+
+/* Lift the brown Rive loader to uncover the website beneath it. */
+.transition-w::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: 2;
+  background: #4a2e20;
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 140ms ease-out;
+}
+.transition-w.luca-opening::before { opacity: 1; }
+.transition-w .transition-rive { z-index: 1; }
+@keyframes luca-loader-reveal {
+  from { transform: translate3d(0, 0, 0); }
+  to { transform: translate3d(0, -105%, 0); }
+}
+.transition-w.luca-opening {
+  animation: luca-loader-reveal 850ms cubic-bezier(.76, 0, .24, 1) forwards;
+  will-change: transform;
+}
+@media (prefers-reduced-motion: reduce) {
+  .transition-w.luca-opening { animation-duration: 250ms; }
+}

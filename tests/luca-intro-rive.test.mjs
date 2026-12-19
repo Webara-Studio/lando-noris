@@ -66,3 +66,26 @@ test('page-transition Rive repeatedly writes and wipes green LUCA on brown until
   assert.ok(Math.abs(nested.props.scaleX - 4.4) < 1e-4, 'mobile intro wordmark should be sized to read as LUCA');
   assert.ok(Math.abs(nested.props.scaleY - 4.4) < 1e-4, 'mobile intro wordmark should be sized to read as LUCA');
 });
+
+test('the brown Luca loader lifts away to reveal the website after page load', () => {
+  const runtime = readFileSync(join(root, 'js/lando.gold-v3.js'), 'utf8');
+  const stylesheet = readFileSync(join(root, 'css/luca-site-fix.css'), 'utf8');
+  const handoffStart = runtime.indexOf('function H$');
+  const handoffEnd = runtime.indexOf('var xU', handoffStart);
+  assert.notEqual(handoffStart, -1, 'missing Rive page-in hand-off');
+  const handoff = runtime.slice(handoffStart, handoffEnd);
+  assert.match(handoff, /ZK\.style\.visibility="visible"/, 'the loader must be restored before it exits');
+  assert.match(handoff, /ZK\.style\.pointerEvents="none"/, 'the exiting curtain must not block the revealed page');
+  assert.match(handoff, /ZK\.classList\.add\("luca-opening"\)/, 'the reveal must start with the actual Rive page-in');
+  assert.match(handoff, /\},900\)/, 'the loader must stay visible for the full reveal');
+  assert.ok(runtime.includes('ZK.classList.remove("luca-opening")'), 'reset the reveal before the next page transition');
+  assert.match(stylesheet, /\.transition-w::before/, 'an opaque brand-brown curtain must remain above the website');
+  assert.match(stylesheet, /background:\s*#4a2e20/i, 'the curtain must match the existing loader backdrop');
+  assert.match(stylesheet, /\.transition-w \.transition-rive\s*\{[^}]*z-index:\s*1/s, 'the Rive mark must remain on its own layer');
+  assert.match(stylesheet, /\.transition-w\.luca-opening::before/, 'the exit curtain must cover transparent or changing Rive frames');
+  assert.match(stylesheet, /z-index:\s*2/, 'the curtain must sit above the Rive canvas during the reveal');
+  assert.match(stylesheet, /@keyframes luca-loader-reveal/, 'the page hand-off needs a visible motion sequence');
+  assert.match(stylesheet, /\.transition-w\.luca-opening/, 'the Rive transition overlay must run the curtain animation');
+  assert.match(stylesheet, /-105%/, 'the brown loader should lift away to reveal the website');
+  assert.match(stylesheet, /prefers-reduced-motion:\s*reduce/, 'shorten the curtain motion for reduced-motion users');
+});
