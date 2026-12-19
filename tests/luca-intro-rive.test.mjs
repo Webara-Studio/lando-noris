@@ -28,7 +28,7 @@ test('page-transition Rive repeatedly writes and wipes green LUCA on brown until
   assert.equal(trims.length, 4, 'each letter should use a Rive trim-path reveal/wipe');
   const main = wordmark.animations.find((animation) => animation.props.name === 'main');
   assert.ok(main, 'missing repeating draw/wipe timeline');
-  assert.equal(main.props.duration, 30, 'the write/wipe loop should complete fast enough to show before a quick page load');
+  assert.equal(main.props.duration, 120, 'the write/wipe loop should take about two seconds rather than flashing');
   assert.equal(main.props.loopValue, 1, 'draw/wipe sequence should repeat while the loader remains visible');
   assert.equal(main.children.length, 8, 'timeline should animate start and end trims for all four letters');
   const animatedTrimIds = [...new Set(main.children.map((track) => track.props.objectId))].sort();
@@ -43,6 +43,15 @@ test('page-transition Rive repeatedly writes and wipes green LUCA on brown until
     assert.equal(endTrack.children[0].children.at(-1).props.value, 1, 'each letter completes its write');
     assert.equal(startTrack.children[0].children.at(-1).props.value, 1, 'each letter is fully wiped before the next loop');
   }
+  const drawCompleteAtFrame = Math.max(...main.children
+    .filter((track) => track.children[0].props.propertyKey === 115)
+    .map((track) => track.children[0].children.at(-2).props.frame));
+  const firstWipeAtFrame = Math.min(...main.children
+    .filter((track) => track.children[0].props.propertyKey === 114)
+    .map((track) => track.children[0].children[1].props.frame));
+  assert.equal(drawCompleteAtFrame, 48, 'finish writing LUCA in the first 0.8 seconds');
+  assert.equal(firstWipeAtFrame, 72, 'hold the completed wordmark before erasing it');
+
   const wordmarkColors = wordmark.objects.filter((object) => object.type === 'SolidColor');
   assert.equal(wordmarkColors.length, 4);
   assert.ok(wordmarkColors.every((color) => color.props.colorValue === 0xffd2ff00), 'LUCA strokes should be green');
