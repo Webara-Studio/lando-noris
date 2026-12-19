@@ -28,7 +28,7 @@ test('page-transition Rive repeatedly writes and wipes green LUCA on brown until
   assert.equal(trims.length, 4, 'each letter should use a Rive trim-path reveal/wipe');
   const main = wordmark.animations.find((animation) => animation.props.name === 'main');
   assert.ok(main, 'missing repeating draw/wipe timeline');
-  assert.equal(main.props.duration, 90);
+  assert.equal(main.props.duration, 30, 'the write/wipe loop should complete fast enough to show before a quick page load');
   assert.equal(main.props.loopValue, 1, 'draw/wipe sequence should repeat while the loader remains visible');
   assert.equal(main.children.length, 8, 'timeline should animate start and end trims for all four letters');
   const animatedTrimIds = [...new Set(main.children.map((track) => track.props.objectId))].sort();
