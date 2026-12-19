@@ -28,6 +28,8 @@ test('page-transition Rive draws LUCA in the intro and retains the nested transi
   assert.equal(trims.length, 4, 'each letter should use a Rive trim-path reveal');
   const main = wordmark.animations.find((animation) => animation.props.name === 'main');
   assert.ok(main, 'missing draw-on timeline');
+  assert.equal(main.props.duration, 30, 'the complete intro reveal must finish within the first half-second');
+  assert.equal(main.props.loopValue, 0, 'the wordmark should hold once fully drawn');
   assert.equal(main.children.length, 4, 'draw-on timeline should animate all four letter paths');
   const animatedTrimIds = main.children.map((track) => track.props.objectId).sort();
   assert.deepEqual(animatedTrimIds, trims.map((trim) => trim.id).sort());
@@ -42,4 +44,6 @@ test('page-transition Rive draws LUCA in the intro and retains the nested transi
   const nested = transition.objects.find((object) => object.type === 'NestedArtboard');
   assert.ok(nested, 'page transition should retain its nested logo artboard');
   assert.equal(nested.props.artboardId, wordmark.id, 'transition still references the Luca wordmark');
+  assert.ok(Math.abs(nested.props.scaleX - 4.4) < 1e-4, 'mobile intro wordmark should be sized to read as LUCA');
+  assert.ok(Math.abs(nested.props.scaleY - 4.4) < 1e-4, 'mobile intro wordmark should be sized to read as LUCA');
 });
